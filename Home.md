@@ -18,11 +18,11 @@ To run the installer - its a two step process. (Run the commands in below steps)
 * Create AWS account with permissions/privileges to create the 
   [AWS Resources](#aws-resources) (listed below) in us-east-1 region. 
 * Use RHEL 7 instance as your installer box. More details please refer [here](https://github.com/tmobile/jazz-installer/wiki/Launch-AWS-RHEL7-Instance-for-Installer)
-* SSH to RHEL 7 instance and follow steps below 4 commands
+* SSH to RHEL 7 instance and follow steps with 4 commands
 
-# Setup the RHEL 7 server with the installer (4 Commands)
+# Setup the RHEL 7 server with the installer
 
-Below first command to be executed inside RHEL 7 instance, which will install all required softwares in the RHEL server
+Execute the below 4-Commands. The first command to be executed inside RHEL 7 instance, which will install all required softwares in the RHEL server
 And will also clone the repository.
 
  1. curl -L    https://raw.githubusercontent.com/tmobile/jazz-installer/master/installscripts/terraforminstaller/rhel7Installer.sh?token=AcuYLenmwbouJf97yJnDDi8dfVBjnR4Sks5ZhjtrwA%3D%3D -o rhel7Installer.sh
