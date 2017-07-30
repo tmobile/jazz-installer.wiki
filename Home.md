@@ -13,9 +13,8 @@ Jazz Serverless Development Framework: Developer Preview Installer
 
  1. curl -L    https://raw.githubusercontent.com/tmobile/jazz-installer/master/installscripts/terraforminstaller/rhel7Installer.sh?token=AcuYLenmwbouJf97yJnDDi8dfVBjnR4Sks5ZhjtrwA%3D%3D -o rhel7Installer.sh
 
-
-  Above command to be executed inside RHEL 7 instance, which will install all required softwares in the RHEL server
-  And will also clone the repository.
+* Above command to be executed inside RHEL 7 instance, which will install all required softwares in the RHEL server
+* And will also clone the repository.
 
 
  2. chmod +x rhel7Installer.sh
