@@ -34,7 +34,7 @@ Example :
     Default region name= us-east-1
     Default output format=json
 		
-cd ./jazz-installer/installscripts/wizard
+ 4. cd ./jazz-installer/installscripts/wizard
 
 ## Scenario 1 - Building full stack (Network, Instances and the rest of the stack).
  1. ./run.py
