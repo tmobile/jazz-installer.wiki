@@ -23,6 +23,7 @@ https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Instances:sort=insta
 Once the instance is up and running, provide a proper name to the Instance.
 
 Connect via putty - for which Identify the IP Address of the Instance   
-1) IP Address also provide the SSH --> Auth --> Private key path and filename
+1) IP Address 
+2) also provide the SSH --> Auth --> Private key path and filename
 
 Once you login into the RHEL7 installer box, follow the installation instructions.
