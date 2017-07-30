@@ -6,8 +6,8 @@ Jazz Serverless Development Framework: Developer Preview Installer
 # Overview
 
 # Prerequisites
-* Create AWS account with necessary [permissions](#aws-account-permissions).The AWS account should have privilage to create the following
-  AWS Resources in us-east-1 region. https://github.com/tmobile/jazz-installer#aws-resources
+* Create AWS account with necessary [permissions](#aws-account-permissions).The AWS account should have privilege to create the following
+  [AWS Resources](#aws-resources) in us-east-1 region. 
 * Use RHEL 7 instance as your installer box.
 * SSH to RHEL 7 instance and follow steps below, 
 
