@@ -47,6 +47,7 @@ Example :
 
 ## Scenario 1 - Building full stack (Network, Instances and the rest of the stack).
  1. ./run.py
+
  Follow the prompts: (Please use only lowercase alphabets & numbers for tag Name. Some of the artifacts are named using this and AWS has restrictions on the name. Please check AWS console if there are artifacts created with this name. If yes please choose another name)
 
  
