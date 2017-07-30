@@ -12,6 +12,7 @@ Jazz Serverless Development Framework: Developer Preview Installer
 * Use RHEL 7 instance as your installer box.
 * SSH to RHEL 7 instance and follow steps below,
 * Use your GitHub account to clone the repo
+
   git clone https://github.com/tmobile/jazz-installer.git
  
  1. curl -L    https://raw.githubusercontent.com/tmobile/jazz-installer/master/installscripts/terraforminstaller/rhel7Installer.sh?token=AcuYLenmwbouJf97yJnDDi8dfVBjnR4Sks5ZhjtrwA%3D%3D -o rhel7Installer.sh
