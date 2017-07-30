@@ -1,8 +1,7 @@
 # jazz-installer
 Jazz Serverless Development Framework: Developer Preview Installer
 
-## Jazz Serverless Development Framework
-Please refer [here](https://github.com/tmobile/jazz-core/wiki)
+For more details on Jazz Serverless Development Framework, Please refer [here](https://github.com/tmobile/jazz-core/wiki)
 
 # Prerequisites
 * Create AWS account with permissions/privileges to create the 
