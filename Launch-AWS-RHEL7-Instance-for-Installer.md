@@ -27,3 +27,5 @@ Connect via putty - for which Identify the IP Address of the Instance
 2) also provide the SSH --> Auth --> Private key path and filename
 
 Once you login into the RHEL7 installer box, follow the installation instructions.
+
+Return back to Installer documentation. [BACK](https://github.com/tmobile/jazz-installer/wiki#prerequisites)
