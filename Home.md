@@ -20,7 +20,7 @@ To run the installer - its a two step process. (Run the commands in below steps)
 * Use RHEL 7 instance as your installer box. More details please refer [here](https://github.com/tmobile/jazz-installer/wiki/Launch-AWS-RHEL7-Instance-for-Installer)
 * SSH to RHEL 7 instance and follow steps below 4 commands
 
-# 4 Commands to setup RHEL 7 Server Framework-installer
+# Setup the RHEL 7 server with the installer (4 Commands)
 
 Below first command to be executed inside RHEL 7 instance, which will install all required softwares in the RHEL server
 And will also clone the repository.
