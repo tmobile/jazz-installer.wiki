@@ -140,9 +140,6 @@ Follow the prompts:
 # Limitations
 We are creating the stack on us-east-1 region. Because us-east-2 has permission issue with s3 Bucket and Cognito resource is not available in us-west-1 region.
 
-# AWS Account permissions
-Following permissions are needed to the user that who's user-key is to be used to install the framework.
-
 # Stack Creation Flow
 Terraform will create the stack with the following AWS resources,
 
