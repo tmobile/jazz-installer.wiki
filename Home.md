@@ -6,7 +6,7 @@ For more details on Jazz Serverless Development Framework, Please refer [here](h
 # Prerequisites
 * Create AWS account with permissions/privileges to create the 
   [AWS Resources](#aws-resources) (listed below) in us-east-1 region. 
-* Use RHEL 7 instance as your installer box.
+* Use RHEL 7 instance as your installer box. More details please refer [here](https://github.com/tmobile/jazz-installer/wiki/Launch-AWS-RHEL7-Instance-for-Installer)
 * SSH to RHEL 7 instance and follow steps below, 
 
 # Commands to setup RHEL 7 Server Framework-installer
