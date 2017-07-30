@@ -6,7 +6,7 @@ Jazz Serverless Development Framework: Developer Preview Installer
 # Overview
 
 # Prerequisites
-* Create AWS account with necessary permissions.The AWS account should have privillage to create the following
+* Create AWS account with necessary permissions.The AWS account should have privilage to create the following
   AWS Resources in us-east-1 region. https://github.com/tmobile/jazz-installer#aws-resources
 * Use RHEL 7 instance as your installer box.
 * SSH to RHEL 7 instance and follow steps below, 
@@ -36,8 +36,8 @@ cd ./jazz-installer/installscripts/wizard
 
 ## Scenario 1 - Building full stack (Network, Instances and the rest of the stack).
  1. ./run.py
- 
- Follow the prompts:
+ Follow the prompts: (Please use only lowercase alphabets & numbers for tag Name. Some of the artifacts are named using this and AWS has restrictions on the name. Please check AWS console if there are artifacts created with this name. If yes please choose another name)
+
  
      Please provide the tag Name to Prefix your Stack(Eg:- jazz10 ): jazz123
      Do you need full stack including network(Y/N): Y
@@ -127,6 +127,9 @@ Follow the prompts:
 
 # Limitations
 We are creating the stack on us-east-1 region. Because us-east-2 has permission issue with s3 Bucket and Cognito resource is not available in us-west-1 region.
+
+# AWS Account permissions
+Following permissions are needed to the user that who's user-key is to be used to install the framework.
 
 # Stack Creation Flow
 Terraform will create the stack with the following AWS resources,
