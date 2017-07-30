@@ -3,6 +3,14 @@ Jazz Serverless Development Framework: Developer Preview Installer
 
 For more details on Jazz Serverless Development Framework, Please refer [here](https://github.com/tmobile/jazz-core/wiki)
 
+To run the installer - its a two step process. (Run the commands in below steps)
+ 1. STEP 1 - Setup the RHEL 7 server with the installer
+ 2. STEP 2 - Choose one of the stack build scenarios
+        a) Scenario 1 - Building full stack (Network, Instances and the rest of the stack).
+        b) Scenario 2 - Building stack in an existing Network (provide Network information to create instances and the rest of the stack).
+        c) Scenario 3 - Building stack using existing jenkins/BitBucket instances(provide existing bitbucket/jenkins information to create the rest of the stack).
+
+
 # Prerequisites
 * Create AWS account with permissions/privileges to create the 
   [AWS Resources](#aws-resources) (listed below) in us-east-1 region. 
