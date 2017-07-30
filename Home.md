@@ -9,7 +9,7 @@ For more details on Jazz Serverless Development Framework, Please refer [here](h
 * Use RHEL 7 instance as your installer box. More details please refer [here](https://github.com/tmobile/jazz-installer/wiki/Launch-AWS-RHEL7-Instance-for-Installer)
 * SSH to RHEL 7 instance and follow steps below, 
 
-# Commands to setup RHEL 7 Server Framework-installer
+# 4 Commands to setup RHEL 7 Server Framework-installer
 
 Below first command to be executed inside RHEL 7 instance, which will install all required softwares in the RHEL server
 And will also clone the repository.
