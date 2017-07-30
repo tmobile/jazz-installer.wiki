@@ -10,11 +10,12 @@ Jazz Serverless Development Framework: Developer Preview Installer
 * Create AWS account with necessary permissions.The AWS account should have privillage to create the following
   AWS Resources in us-east-1 region. https://github.com/tmobile/jazz-installer#aws-resources
 * Use RHEL 7 instance as your installer box.
-* SSH to RHEL 7 instance and follow steps below,
+* SSH to RHEL 7 instance
 * Use your GitHub account to clone the repo
 
   git clone https://github.com/tmobile/jazz-installer.git
- 
+*  Follow steps below:
+
  1. curl -L    https://raw.githubusercontent.com/tmobile/jazz-installer/master/installscripts/terraforminstaller/rhel7Installer.sh?token=AcuYLenmwbouJf97yJnDDi8dfVBjnR4Sks5ZhjtrwA%3D%3D -o rhel7Installer.sh
  1. chmod +x rhel7Installer.sh
  2. ./rhel7Installer.sh
