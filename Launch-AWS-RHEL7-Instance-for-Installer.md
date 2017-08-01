@@ -11,13 +11,11 @@ https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Instances:sort=insta
 
 6. Click on "Review and Launch" button 
 
-7. Click on "Edit on security group" link and add Link for Custom tcp and port 8080
+7. Click on "Launch" Button
 
-8. Click on "Launch" Button
+8. Select the appropriate “Existing RSA Key" to later connect via Putty.
 
-9. Select the appropriate “Existing RSA Key" to later connect via Putty.
-
-10. Click on “Launch Instances”.
+9. Click on “Launch Instances”.
     This will take some time to launch the instance.
 
 Once the instance is up and running, provide a proper name to the Instance.
