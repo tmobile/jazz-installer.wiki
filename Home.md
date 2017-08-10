@@ -6,15 +6,11 @@ For more details on Jazz Serverless Development Framework, please refer [here](h
 Installation is a two step process. (Run the commands in below steps)
  1. [Make sure Prerequisites are met](#prerequisites) 
  2. [Setup the RHEL 7 server with the installer](#setup-the-rhel-7-server-with-the-installer)
- 
-Installer supports the following scenario's. Please choose your scenario:
-        
-    a) [Scenario 1](#scenario-1---building-full-stack-network-instances-and-the-rest-of-the-stack)- Building full stack (Network, Instances and the rest of the stack).
 
-    b) [Scenario 2](#scenario-2---building-stack-in-an-existing-network-provide-network-information-to-create-instances-and-the-rest-of-the-stack) - Building stack in an existing Network (provide Network information to create instances and the rest of the stack).
-
-    c) [Scenario 3](#scenario-3---building-stack-using-existing-jenkinsbitbucket-instancesprovide-existing-bitbucketjenkins-information-to-create-the-rest-of-the-stack) - Building stack using existing jenkins/BitBucket instances(provide existing bitbucket/jenkins information to create the rest of the stack).
-
+Installer supports the following scenario's:
+ 1. [Building full stack](#scenario-1---building-full-stack-network-instances-and-the-rest-of-the-stack):  Network, Instances and the rest of the stack.
+ 2. [Building stack in an existing Network](#scenario-2---building-stack-in-an-existing-network-provide-network-information-to-create-instances-and-the-rest-of-the-stack): Provide network information to create instances and the rest of the stack.
+3. [Building stack using existing Jenkins and BitBucket instances](#scenario-3---building-stack-using-existing-jenkinsbitbucket-instancesprovide-existing-bitbucketjenkins-information-to-create-the-rest-of-the-stack):  Provide existing Jenkins and Bitbucket instances information to create the rest of the stack.
 
 # Prerequisites
 * Create AWS account with permissions/privileges to create the 
