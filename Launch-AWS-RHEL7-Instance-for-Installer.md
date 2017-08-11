@@ -7,7 +7,7 @@ https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Instances:sort=insta
 
 3. Select RHEL7 instances
 
-4. Select Instance type "t2.medium"
+4. Select Instance type "t2.micro"
 
 6. Click on "Review and Launch" button 
 
