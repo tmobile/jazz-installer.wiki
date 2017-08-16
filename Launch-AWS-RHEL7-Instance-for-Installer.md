@@ -26,4 +26,4 @@ Connect via putty - for which Identify the IP Address of the Instance
 
 Once you login into the RHEL7 installer box, follow the installation instructions.
 
-Return back to Installer documentation. [BACK](https://github.com/tmobile/jazz-installer/wiki#prerequisites)
+Return [back](https://github.com/tmobile/jazz-installer/wiki#prerequisites) to Installer documentation. 
