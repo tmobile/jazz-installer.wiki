@@ -64,7 +64,7 @@ Note:
 * Please create the following adminid/password on Bitbucket Server before you proceed: jenkins1/jenkinsadmin
 * For your convenience we have provided scripts to create Jenkins/Bitbucket servers to test the scenario using existing network.
 Please follow the section,
-        [Create Jenkins/Bitbucket servers for Scenario 3](https://github.com/tmobile/jazz-installer/wiki/Jazz-Installation-scenarios#create-jenkinsbitbucket-servers-for-scenario-3)
+        [Create Jenkins/Bitbucket servers for Scenario 3](#create-jenkinsbitbucket-servers)
 
 In case if you have had to to run ./run.py manually please ensure you have entered first the below two prompts
 
@@ -83,7 +83,7 @@ Follow the prompts:
      Please provide bitbucket Server PublicIp: 54.90.228.149
 
 
-## Create Jenkins/Bitbucket servers for Scenario 3
+## Create Jenkins/Bitbucket servers
 
       cd ./jazz-installer/installscripts/terraform-unix-existinginstances-jazz/
     
