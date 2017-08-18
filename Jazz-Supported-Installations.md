@@ -14,6 +14,7 @@ Jazz installer can be used to setup the Framework using below 3 approaches
    
    Follow the prompts to Install the Framework: 
  
+     Please provide the tag Name to Prefix your Stack(Eg:- jazz10 ): jazz123
      Do you need full stack including network(Y/N): Y
      
    **The installer would take some time to install the the framework and once completed settings.txt would contain the Framework's related URLs (Jenkins, BitBucket, Jazz Web Application).**
