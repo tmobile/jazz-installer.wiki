@@ -8,7 +8,10 @@ b) [Scenario 2](#scenario-2---building-stack-in-an-existing-network-provide-netw
 
 c) [Scenario 3](#scenario-3---building-stack-using-existing-jenkinsbitbucket-instancesprovide-existing-bitbucketjenkins-information-to-create-the-rest-of-the-stack) - Building stack using existing jenkins/BitBucket instances(provide existing bitbucket/jenkins information to create the rest of the stack).
 
-## Full Stack Installation - (Network, Instances and the rest of the stack).
+## Full Stack Installation
+ 
+   Installs Network, Instances and the rest of the stack.
+   
    Follow the prompts to Install the Framework: 
  
      Do you need full stack including network(Y/N): Y
