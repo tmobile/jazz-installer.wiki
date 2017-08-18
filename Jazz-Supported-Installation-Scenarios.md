@@ -2,11 +2,11 @@
 
 Jazz installer can be used to setup the Framework using below 3 approaches
 
-a) [Full Stack Installation](#scenario-1---building-full-stack-network-instances-and-the-rest-of-the-stack)- Building full stack (Network, Instances and the rest of the stack).
+a) [Full Stack Installation](#full-stack-installation)- Installs Network, Instances and the rest of the stack.
 
-b) [Scenario 2](#scenario-2---building-stack-in-an-existing-network-provide-network-information-to-create-instances-and-the-rest-of-the-stack) - Building stack in an existing Network (provide Network information to create instances and the rest of the stack).
+b) [Installation with existing network](#installation-with-existing-network) - Uses existing network to build the stack.
 
-c) [Scenario 3](#scenario-3---building-stack-using-existing-jenkinsbitbucket-instancesprovide-existing-bitbucketjenkins-information-to-create-the-rest-of-the-stack) - Building stack using existing jenkins/BitBucket instances(provide existing bitbucket/jenkins information to create the rest of the stack).
+c) [Installation with existing Jenkins and Bitbucket servers](#installation-with-existing-jenkins-and-bitbucket-servers) - Uses existing Jenkins and Bitbucket Servers (as provided) to build the stack.
 
 ## Full Stack Installation
  
