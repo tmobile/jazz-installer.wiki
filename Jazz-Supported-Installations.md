@@ -17,7 +17,9 @@ Jazz installer can be used to setup the Framework using below 3 approaches
      Please provide the tag Name to Prefix your Stack(Eg:- jazz10 ): jazz123
      Do you need full stack including network(Y/N): Y
      
-   **The installer would take some time to install the the framework and once completed settings.txt would contain the Framework's related URLs (Jenkins, BitBucket, Jazz Web Application).**
+   ** (Please use only lowercase alphabets & numbers for tag Name. Some of the artifacts are named using this and AWS has restrictions on the name. Please check AWS console if there are artifacts created with this name. If yes please choose another name)**
+
+   **The installer would take some time to install the the framework and once completed the settings.txt would contain the Framework's related URLs (Jenkins, BitBucket, Jazz Web Application).**
 
 
  Note: 
@@ -40,6 +42,8 @@ You might have already entered the below prompt options;
 
      Please provide the tag Name to Prefix your Stack(Eg:- jazz10 ): jazz123
      Do you need full stack including network(Y/N): n
+
+   ** (Please use only lowercase alphabets & numbers for tag Name. Some of the artifacts are named using this and AWS has restrictions on the name. Please check AWS console if there are artifacts created with this name. If yes please choose another name)**
 
 Then follow the prompts:
 
@@ -66,6 +70,8 @@ In case if you have had to to run ./run.py manually please ensure you have enter
 
      Please provide the tag Name to Prefix your Stack(Eg:- jazz10 ): jazz700
      Do you need full stack including network(Y/N): n
+
+   ** (Please use only lowercase alphabets & numbers for tag Name. Some of the artifacts are named using this and AWS has restrictions on the name. Please check AWS console if there are artifacts created with this name. If yes please choose another name)**
 
 Follow the prompts:
 
