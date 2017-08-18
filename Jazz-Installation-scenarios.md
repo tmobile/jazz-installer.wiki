@@ -1,6 +1,6 @@
 # Jazz Installation scenarios
 
-Jazz installater can be used to setup the Framework using below 3 approaches
+Jazz installer can be used to setup the Framework using below 3 approaches
 
 a) [Scenario 1](#scenario-1---building-full-stack-network-instances-and-the-rest-of-the-stack)- Building full stack (Network, Instances and the rest of the stack).
 
