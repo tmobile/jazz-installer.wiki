@@ -2,7 +2,7 @@
 
 Jazz installer can be used to setup the Framework using below 3 approaches
 
-1) [Full Stack Installation](#full-stack-installation)- Installs Network, Instances and the rest of the stack.
+1) [Full Stack Installation](#full-stack-installation)- Creates Network and the rest of the stack.
 
 2) [Installation with existing network](#installation-with-existing-network) - Uses existing network to build the stack.
 
