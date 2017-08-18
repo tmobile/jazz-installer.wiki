@@ -28,7 +28,7 @@ c) [Scenario 3](#scenario-3---building-stack-using-existing-jenkinsbitbucket-ins
      ./run.py
    
      
-## Installation with the Network - provide Network information to create instances and the rest of the stack.
+## Installation with existing Network
 
  Existing network Stack installation or Installer CIDR Already exists
 
