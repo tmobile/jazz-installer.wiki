@@ -1,12 +1,12 @@
-# Jazz Installation scenarios
+# Jazz Supported Installations
 
 Jazz installer can be used to setup the Framework using below 3 approaches
 
-a) [Full Stack Installation](#full-stack-installation)- Installs Network, Instances and the rest of the stack.
+1) [Full Stack Installation](#full-stack-installation)- Installs Network, Instances and the rest of the stack.
 
-b) [Installation with existing network](#installation-with-existing-network) - Uses existing network to build the stack.
+2) [Installation with existing network](#installation-with-existing-network) - Uses existing network to build the stack.
 
-c) [Installation with existing Jenkins and Bitbucket servers](#installation-with-existing-jenkins-and-bitbucket-servers) - Uses existing Jenkins and Bitbucket Servers (as provided) to build the stack.
+3) [Installation with existing Jenkins and Bitbucket servers](#installation-with-existing-jenkins-and-bitbucket-servers) - Uses existing Jenkins and Bitbucket Servers (as provided) to build the stack.
 
 ## Full Stack Installation
  
@@ -16,8 +16,6 @@ c) [Installation with existing Jenkins and Bitbucket servers](#installation-with
  
      Do you need full stack including network(Y/N): Y
      
-   If Y is the option then - [scenario 1](https://github.com/tmobile/jazz-installer/wiki/Jazz-Installation-scenarios#scenario-1---building-full-stack-network-instances-and-the-rest-of-the-stack) Installion flow is executed.
-
    **The installer would take some time to install the the framework and once completed settings.txt would contain the Framework's related URLs (Jenkins, BitBucket, Jazz Web Application).**
 
 
@@ -35,10 +33,7 @@ c) [Installation with existing Jenkins and Bitbucket servers](#installation-with
 
  Existing network Stack installation or Installer CIDR Already exists
 
- Building stack in an existing Network (provide Network information to create instances and the rest of the stack).
- 
-     
- If N is the option then - [scenario 2](https://github.com/tmobile/jazz-installer/wiki/Jazz-Installation-scenarios#scenario-2---building-stack-in-an-existing-network-provide-network-information-to-create-instances-and-the-rest-of-the-stack) Installion flow is executed.
+ Building stack in an existing Network (provide Network information to create instances and the rest of the stack).  
 
 You might have already entered the below prompt options;
 
@@ -56,15 +51,15 @@ Then follow the prompts:
      
 ## Installation with Existing Jenkins and Bitbucket servers 
 
-Building stack using existing jenkins/BitBucket instances and Provide existing bitbucket/jenkins information to create the rest of the stack. Read more about [Scenario-3](https://github.com/tmobile/jazz-installer/wiki/Jazz-Installation-scenarios#scenario-3---building-stack-using-existing-jenkinsbitbucket-instancesprovide-existing-bitbucketjenkins-information-to-create-the-rest-of-the-stack)
+Building stack using existing jenkins/BitBucket instances and Provide existing bitbucket/jenkins information to create the rest of the stack.
 
 Note: 
 
 * Please create the following adminid/password on Jenkins Server before you proceed: jenkinsadmin/jenkinsadmin
 * Please create the following adminid/password on Bitbucket Server before you proceed: jenkins1/jenkinsadmin
-* For your convenience we have provided scripts to create Jenkins/Bitbucket servers to test the scenario using existing network.
+* For your convenience we have provided scripts to create Jenkins/Bitbucket servers if required.
 Please follow the section,
-        [Create Jenkins/Bitbucket servers for Scenario 3](#create-jenkinsbitbucket-servers)
+        [Create Jenkins/Bitbucket servers](#create-jenkinsbitbucket-servers)
 
 In case if you have had to to run ./run.py manually please ensure you have entered first the below two prompts
 
