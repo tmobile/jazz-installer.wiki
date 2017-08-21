@@ -58,8 +58,6 @@ In case if you have had to to run ./run.py manually please ensure you have enter
      Please provide the tag Name to Prefix your Stack(Eg:- jazz10 ): jazz700
      Do you need full stack including network(Y/N): n
 
-   ** (Please use only lowercase alphabets & numbers for tag Name. Some of the artifacts are named using this and AWS has restrictions on the name. Please check AWS console if there are artifacts created with this name. If yes please choose another name)**
-
 Follow the prompts:
 
      Do you have existing Jenkins and Bitbucket Server(Y/N): y
