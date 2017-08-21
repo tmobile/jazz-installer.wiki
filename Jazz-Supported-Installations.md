@@ -38,13 +38,6 @@ Jazz installer can be used to setup the Framework using below 3 approaches
 
  Building stack in an existing Network (provide Network information to create instances and the rest of the stack).  
 
-You might have already entered the below prompt options;
-
-     Please provide the tag Name to Prefix your Stack(Eg:- jazz10 ): jazz123
-     Do you need full stack including network(Y/N): n
-
-   ** (Please use only lowercase alphabets & numbers for tag Name. Some of the artifacts are named using this and AWS has restrictions on the name. Please check AWS console if there are artifacts created with this name. If yes please choose another name)**
-
 Then follow the prompts:
 
      Do you have existing Jenkins and Bitbucket Server(Y/N): n
