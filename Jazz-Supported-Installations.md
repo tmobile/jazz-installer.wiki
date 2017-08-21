@@ -101,6 +101,27 @@ Follow the prompts:
      
 * Once the script is complete, please pick the values from **./jazz-installer/installscripts/terraform-unix-existinginstances-jazz/settings.txt**
 
+# Installation - status
+  
+  Note: Installation logs will be collected in nohop.out file. This file can be found in  ~/jazz-installer/installscripts/terraform-unix-demo-jazz while installer takes the route of "Full Stack Installation" or in ~/jazz-installer/installscripts/terraform-unix-noinstances-jazz for Installation with existing stack.
+
+     A. The installer will take around 20-30mins (for a AWS RHEL T2.micro instance) to complete.
+     
+       a. To ensure Installation completion, please execute the below statement
+
+              tail -f nohup.out | grep 'Installation Completed!!!'
+
+       b. On Installation completion - you should be able to see the below text as response to above command:
+  
+              Installation Completed!!!
+
+       c. Then run below statement: to get the Jazz Stack details (Jenkins, Bitbucket, Jazz Web Application URLs)
+
+            cat settings.txt
+       
+     B. If the installation does not complete in 40 mins or so, please review the nohop.out for any error messages.
+
+
 # Stack Creation Flow
 Terraform will create the stack with the following AWS resources,
 
