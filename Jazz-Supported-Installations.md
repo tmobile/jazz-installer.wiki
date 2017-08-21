@@ -10,14 +10,8 @@ Jazz installer can be used to setup the Framework using below 3 approaches
 
 ## Full Stack Installation
  
-   Installs Network, Instances and the rest of the stack.
+   Installs Network, Instances and the rest of the stack along with new Jenkins server and BitBucket server.
    
-   Follow the prompts to Install the Framework: 
- 
-     Please provide the tag Name to Prefix your Stack(Eg:- jazz10 ): jazz123
-     Do you need full stack including network(Y/N): Y
-     
-   ** (Please use only lowercase alphabets & numbers for tag Name. Some of the artifacts are named using this and AWS has restrictions on the name. Please check AWS console if there are artifacts created with this name. If yes please choose another name)**
 
    **The installer would take some time to install the the framework and once completed the settings.txt would contain the Framework's related URLs (Jenkins, BitBucket, Jazz Web Application).**
 
