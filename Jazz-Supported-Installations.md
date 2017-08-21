@@ -41,7 +41,11 @@ Then follow the prompts:
      Please provide VPC id: vpc-e1b9b784
      Please provide subnet id: subnet-c5caafee
      Please provide CIDR BLOCK: 172.31.0.0/16
-     
+
+    No further steps are needed and the Installer Wizard will trigger the Installation of the Framework.
+
+    Go to Installation Final Step-4.     
+
 ## Installation with Existing Jenkins and Bitbucket servers 
 
 Building stack using existing jenkins/BitBucket instances and Provide existing bitbucket/jenkins information to create the rest of the stack.
@@ -69,6 +73,10 @@ Follow the prompts:
      Please provide Jenkins Server PublicIp: 54.88.1.198
      Please provide Bitbuckket  Server ELB URL: jazz121-bitbucketelb-1289508647.us-east-1.elb.amazonaws.com
      Please provide bitbucket Server PublicIp: 54.90.228.149
+
+    No further steps are needed and the Installer Wizard will trigger the Installation of the Framework.
+
+    Go to Installation Final Step-4.     
 
 
 ## Create Jenkins/Bitbucket servers
