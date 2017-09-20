@@ -17,5 +17,5 @@ b) Please execute ./destroy.sh in the directory (/home/ec2-user/jazz-installer/i
 
 ## Manual Clean-up
 
-Some Cloud formation stacks will be left over to be deleted manually. In your AWS Account, please search for Cloud Formations starting with the Stack name (that is given during the installation). Select each one of the cloud formation starting with stack name which looks like <Jazz-Stack-Name>-<servicename>-dev/stg/prod.
+Some Cloud formation stacks will be left over to be deleted manually. In your AWS Account, please search for Cloud Formations starting with the Stack name (that is given during the installation). Select each one of the cloud formation starting with stack name which looks like {Jazz-Stack-Name}-{servicename}-dev/stg/prod.
 
