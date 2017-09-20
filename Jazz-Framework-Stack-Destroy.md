@@ -16,13 +16,7 @@ a) Please execute ./destroy.sh in the directory (/home/ec2-user/jazz-installer).
 
 b) Please execute ./destroy.sh in the directory
 
-   Directory (/home/ec2-user/jazz-installer/installscripts/terraform-unix-demo-jazz/scripts) - If full stack creation options have been selected during Installation  
-
-  or Directory (/home/ec2-user/jazz-installer/installscripts/terraform-unix-networkstack/scripts) - for stack creation with existing network. 
-
-This will cleanup the entire Stack. The deletion/destroy logs are outputted into nohup.out file.
-
-      tail -f nohup.out
+   Directory (/home/ec2-user/jazz-installer/installscripts/wizard).This will cleanup the entire Stack. The deletion/destroy logs are outputted into stack_deletion.out file.  
 
 ## Manual Clean-up
 
