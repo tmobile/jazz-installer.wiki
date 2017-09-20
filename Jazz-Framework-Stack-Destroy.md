@@ -14,9 +14,7 @@ a) Please execute ./destroy.sh& in the directory (/home/ec2-user/jazz-installer)
 
       tail -f stack_deletion.out | grep 'Destroy Completed!'
 
-b) Please execute ./destroy.sh& in the directory
-
-   Directory (/home/ec2-user/jazz-installer/installscripts/wizard).This will cleanup the entire Stack. The deletion/destroy logs are outputted into stack_deletion.out file.  
+b) Please execute ./destroy.sh& in the directory (/home/ec2-user/jazz-installer/installscripts/wizard).This will cleanup the entire Stack. The deletion/destroy logs are outputted into stack_deletion.out file.  
 
       tail -f stack_deletion.out | grep 'Destroy Completed!'
 
