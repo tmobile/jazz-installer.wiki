@@ -12,8 +12,11 @@ Note: We are constantly updating the Jazz Framework: the destroy command will be
 
 a) Please execute ./destroy.sh in the directory (/home/ec2-user/jazz-installer). This will cleanup the entire Stack. The deletion/destroy logs are outputted into stack_deletion.out file.
 
+      tail -f stack_deletion.out | grep 'Destroy Completed!'
+
 b) Please execute ./destroy.sh in the directory (/home/ec2-user/jazz-installer/installscripts/terraform-unix-demo-jazz/scripts) or directory (/home/ec2-user/jazz-installer/installscripts/terraform-unix-networkstack/scripts). This will cleanup the entire Stack. The deletion/destroy logs are outputted into nohup.out file.
 
+      tail -f nohup.out
 
 ## Manual Clean-up
 
