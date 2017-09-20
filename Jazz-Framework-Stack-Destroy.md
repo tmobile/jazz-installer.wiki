@@ -8,7 +8,7 @@ Jazz Framework destroy will delete all the Jazz Stack from the AWS Account. Plea
 
 Jazz Installer scripts also includes the destroy Jazz Framework scripts. Just before you decide to delete/destroy the Jazz Framework stack, it is advised to login into the Jazz-Web-UI and delete all stacks that were created using the Framework.
 
-Note: We are constantly updating the Jazz Framework: the destroy command will be either of the below locations
+Note: We are constantly updating the Jazz Framework: the destroy command will be in either of the below locations
 
 a) Please execute ./destroy.sh in the directory (/home/ec2-user/jazz-installer). This will cleanup the entire Stack. The deletion/destroy logs are outputted into stack_deletion.out file.
 
