@@ -10,13 +10,15 @@ Jazz Installer scripts also includes the destroy Jazz Framework scripts. Just be
 
 Note: We are constantly updating the Jazz Framework: the destroy command will be in either of the below locations
 
-a) Please execute ./destroy.sh in the directory (/home/ec2-user/jazz-installer). This will cleanup the entire Stack. The deletion/destroy logs are outputted into stack_deletion.out file.
+a) Please execute ./destroy.sh& in the directory (/home/ec2-user/jazz-installer). This will cleanup the entire Stack. The deletion/destroy logs are outputted into stack_deletion.out file.
 
       tail -f stack_deletion.out | grep 'Destroy Completed!'
 
-b) Please execute ./destroy.sh in the directory
+b) Please execute ./destroy.sh& in the directory
 
    Directory (/home/ec2-user/jazz-installer/installscripts/wizard).This will cleanup the entire Stack. The deletion/destroy logs are outputted into stack_deletion.out file.  
+
+      tail -f stack_deletion.out | grep 'Destroy Completed!'
 
 ## Manual Clean-up
 
