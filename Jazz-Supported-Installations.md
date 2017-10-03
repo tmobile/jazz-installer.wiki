@@ -142,9 +142,9 @@ Follow the prompts:
 
        c. Then run below statement: to get the Jazz Stack details (Jenkins, Bitbucket, Jazz Web Application URLs)
 
-            cat settings.txt in below directory
-                i. [Full Stack Installation] - /home/ec2-user/jazz-installer/installscripts/terraform-unix-demo-jazz/
-                ii. [Installation with existing network] - /home/ec2-user/jazz-installer/installscripts/terraform-unix-demo-jazz/
+            cat settings.txt in below directory based on the scenario you chose.
+                i.   [Full Stack Installation] - /home/ec2-user/jazz-installer/installscripts/terraform-unix-demo-jazz/
+                ii.  [Installation with existing network] - /home/ec2-user/jazz-installer/installscripts/terraform-unix-demo-jazz/
                 iii. [Installation with existing Jenkins and Bitbucket servers] - /home/ec2-user/jazz-installer/installscripts/terraform-unix-noinstances-jazz
        
      B. If the installation does not complete in 40 mins or so, please review the nohop.out for any error messages.
