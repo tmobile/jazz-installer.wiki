@@ -2,9 +2,9 @@
 
 Jazz installer can be used to setup the Framework using below 3 approaches
 
-a) [Scenario 1](#scenario-1---building-full-stack-network-instances-and-the-rest-of-the-stack)- Building full stack (Network, Instances and the rest of the stack) **Currently not supported**
+a) [Scenario 1](#scenario-1---building-full-stack-network-instances-and-the-rest-of-the-stack)- Building full stack (Network, Instances and the rest of the stack)**Note: Currently not supported**)
 
-b) [Scenario 2](#scenario-2---building-stack-in-an-existing-network-provide-network-information-to-create-instances-and-the-rest-of-the-stack) - Building stack in an existing Network (provide Network information to create instances and the rest of the stack).
+b) [Scenario 2](#scenario-2---building-stack-in-an-existing-network-provide-network-information-to-create-instances-and-the-rest-of-the-stack) - Building stack in an existing Network (provide Network information to create instances and the rest of the stack)**Note: Currently not supported**)
 
 c) [Scenario 3](#scenario-3---building-stack-using-existing-jenkinsbitbucket-instancesprovide-existing-bitbucketjenkins-information-to-create-the-rest-of-the-stack) - Building stack using existing jenkins/BitBucket instances(provide existing bitbucket/jenkins information to create the rest of the stack).
 
@@ -22,7 +22,7 @@ c) [Scenario 3](#scenario-3---building-stack-using-existing-jenkinsbitbucket-ins
      default CIDR 10.0.0.0/16 already exists. Please try creating the stack again by providing own subnet**
     
      
-## Scenario 2 - Building stack in an existing Network (provide Network information to create instances and the rest of the stack).
+## Scenario 2 - Building stack in an existing Network (provide Network information to create instances and the rest of the stack) - (**Currently not supported**)
 1. ./run.py
 
 Follow the prompts:
