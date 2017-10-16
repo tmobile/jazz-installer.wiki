@@ -33,14 +33,12 @@ Note:
 Please follow the section,
         [Create Jenkins/Bitbucket servers](#create-jenkinsbitbucket-servers)
 
-In case if you have had to run ./run.py manually, please ensure you have entered first the below two prompts
+In case if you have had to run ./run.py manually, please ensure you have entered first the below prompt:
 
      Please provide the tag Name to Prefix your Stack(Eg:- jazz10 ): jazz700
-     Do you need full stack including network(Y/N): n
 
-Follow the prompts:
+Then follow the prompts:
 
-     Do you have existing Jenkins and Bitbucket Server(Y/N): y
      Please create the following adminid/password on Jenkins Server before you proceed: jenkinsadmin/jenkinsadmin
      Please create the following adminid/password on Bitbucket Server before you proceed: jenkins1/jenkinsadmin
      Press the <ENTER> key to continue...
@@ -67,20 +65,20 @@ Follow the prompts:
 
       variable "vpc" {
       type = "string"
-      default = "vpc-e1b9b784"   // us-east-1
+      default = **"vpc-e1b9b784"**   // us-east-1
       }
       variable "subnet" {
       type = "string"
-      default = "subnet-c5caafee"         // us-east-1
+      default = **"subnet-c5caafee"**         // us-east-1
       }
       variable "cidrblocks" {
       type = "string"
-      default = "172.31.0.0/16"
+      default = **"172.31.0.0/16"**
       }
       
 * Execute the following in ./jazz-installer/installscripts/terraform-unix-existinginstances-jazz/       
       
-      nohup ./scripts/create.sh &
+      **nohup ./scripts/create.sh &**
      
 * Once the script is complete, please pick the values from **./jazz-installer/installscripts/terraform-unix-existinginstances-jazz/settings.txt**
 
