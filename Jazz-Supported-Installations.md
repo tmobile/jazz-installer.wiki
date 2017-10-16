@@ -67,7 +67,7 @@ Follow the prompts:
 
       variable "vpc" {
       type = "string"
-      default = "**vpc-e1b9b784**"   // us-east-1
+      default = "vpc-e1b9b784"   // us-east-1
       }
       variable "subnet" {
       type = "string"
