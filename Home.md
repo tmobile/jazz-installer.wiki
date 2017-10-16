@@ -7,10 +7,8 @@ Installation is a two step process. (Run the commands in below steps)
  1. [Make sure Prerequisites are met](#prerequisites) 
  2. [Setup the RHEL 7 server with the installer](#setup-the-rhel-7-server-with-the-installer)
 
-Installer supports the following scenario's:
- 1. Building full stack:  Network, Instances and the rest of the stack.
- 2. Building stack in an existing Network: Provide network information to create instances and the rest of the stack.
-3. Building stack using existing Jenkins and BitBucket instances: Provide existing Jenkins and Bitbucket instances information to create the rest of the stack.
+Installer supports the following scenario:
+* Building stack using existing Jenkins and BitBucket instances: Provide existing Jenkins and Bitbucket instances information to create the rest of the stack.
 
 # Prerequisites
 * Create AWS account with permissions/privileges to create the 
