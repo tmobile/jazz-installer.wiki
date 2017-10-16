@@ -1,12 +1,8 @@
 # Jazz Supported Installations
 
-Jazz installer can be used to setup the Framework using below 3 approaches
+Jazz installer can be used to setup the Framework using the below approach:
 
-1) [Full Stack Installation](#full-stack-installation)- Creates Network and the rest of the stack.
-
-2) [Installation with existing network](#installation-with-existing-network) - Uses existing network to build the stack.
-
-3) [Installation with existing Jenkins and Bitbucket servers](#installation-with-existing-jenkins-and-bitbucket-servers) - Uses existing Jenkins and Bitbucket Servers (as provided) to build the stack.
+* [Installation with existing Jenkins and Bitbucket servers](#installation-with-existing-jenkins-and-bitbucket-servers) - Uses existing Jenkins and Bitbucket Servers (as provided) to build the stack.
 
 ## AWS Resources 
 
@@ -23,45 +19,7 @@ AWS Resources used by the Jazz Framework are as follows:
     AWS::Lambda
     AWS::S3::Bucket
     AWS::Elasticsearch::Domain
-
-
-## Full Stack Installation
- 
-   Installs Network, Instances and the rest of the stack along with new Jenkins server and BitBucket server.
-   
-
-   **The installer would take some time to install the the framework and once completed the settings.txt would contain the Framework's related URLs (Jenkins, BitBucket, Jazz Web Application).**
-
-
- Note: 
- * If the CIDR already exists, the script will exit with the following message and indicates further installer steps are to be followed
- 
-     **cidrcheck command =  aws ec2 describe-subnets --filters Name=cidrBlock,Values=10.0.0.0/16 --output=text > ./cidrexists
-     default CIDR 10.0.0.0/16 already exists. Please try creating the stack again by providing own subnet**
-
-   **Then run the below command to proceed with installation. Which is that the installer will follow the Option 2 flow:**
-
-     ./run.py
-   
-     
-## Installation with existing Network
-
- Existing network Stack installation or Installer CIDR Already exists
-
- Building stack in an existing Network (provide Network information to create instances and the rest of the stack).  
-
-Then follow the prompts:
-
-     Do you have existing Jenkins and Bitbucket Server(Y/N): n
-     We will create Jenkins and Bitbucket Servers using the Network Stack you provided
-     Please have vpc,subnet and cidr blocks handy
-     Please provide VPC id: vpc-e1b9b784
-     Please provide subnet id: subnet-c5caafee
-     Please provide CIDR BLOCK: 172.31.0.0/16
-
- No further steps are needed and the Installer Wizard will trigger the Installation of the Framework.
-
- Go to Installation Final Step-4.     
+    
 
 ## Installation with Existing Jenkins and Bitbucket servers 
 
