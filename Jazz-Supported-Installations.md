@@ -33,7 +33,7 @@ Note:
 Please follow the section,
         [Create Jenkins/Bitbucket servers](#create-jenkinsbitbucket-servers)
 
-In case if you have had to to run ./run.py manually please ensure you have entered first the below two prompts
+In case if you have had to run ./run.py manually, please ensure you have entered first the below two prompts
 
      Please provide the tag Name to Prefix your Stack(Eg:- jazz10 ): jazz700
      Do you need full stack including network(Y/N): n
