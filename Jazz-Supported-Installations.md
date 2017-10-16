@@ -71,11 +71,11 @@ Follow the prompts:
       }
       variable "subnet" {
       type = "string"
-      default = "**subnet-c5caafee**"         // us-east-1
+      default = "subnet-c5caafee"         // us-east-1
       }
       variable "cidrblocks" {
       type = "string"
-      default = "**172.31.0.0/16**"
+      default = "172.31.0.0/16"
       }
       
 * Execute the following in ./jazz-installer/installscripts/terraform-unix-existinginstances-jazz/       
@@ -102,9 +102,7 @@ Follow the prompts:
 
             cat settings.txt in below directory based on the scenario you chose.
 
-                i.   [Full Stack Installation] - /home/ec2-user/jazz-installer/installscripts/terraform-unix-demo-jazz/
-                ii.  [Installation with existing network] - /home/ec2-user/jazz-installer/installscripts/terraform-unix-demo-jazz/
-                iii. [Installation with existing Jenkins and Bitbucket servers] - /home/ec2-user/jazz-installer/installscripts/terraform-unix-noinstances-jazz
+              [Installation with existing Jenkins and Bitbucket servers] - /home/ec2-user/jazz-installer/installscripts/terraform-unix-noinstances-jazz
        
      B. If the installation does not complete in 40 mins or so, please review the nohop.out for any error messages.
 
