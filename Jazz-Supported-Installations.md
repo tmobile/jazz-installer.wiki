@@ -65,20 +65,20 @@ Then follow the prompts:
 
       variable "vpc" {
       type = "string"
-      default = **"vpc-e1b9b784"**   // us-east-1
+      default = "vpc-e1b9b784"   // us-east-1
       }
       variable "subnet" {
       type = "string"
-      default = **"subnet-c5caafee"**         // us-east-1
+      default = "subnet-c5caafee"         // us-east-1
       }
       variable "cidrblocks" {
       type = "string"
-      default = **"172.31.0.0/16"**
+      default = "172.31.0.0/16"
       }
       
 * Execute the following in ./jazz-installer/installscripts/terraform-unix-existinginstances-jazz/       
       
-      **nohup ./scripts/create.sh &**
+      nohup ./scripts/create.sh &
      
 * Once the script is complete, please pick the values from **./jazz-installer/installscripts/terraform-unix-existinginstances-jazz/settings.txt**
 
