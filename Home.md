@@ -5,7 +5,7 @@ For more details on Jazz Serverless Development Framework, please refer [here](h
 
 Installation is a two step process. (Run the commands in below steps)
  1. [Make sure Prerequisites are met](#prerequisites) 
- 2. [[Setup the RHEL 7 server with the installer]](https://github.com/tmobile/jazz-installer/wiki/Launch-AWS-RHEL7-Instance-for-Installer)
+ 2. [Setup the RHEL 7 server with the installer](https://github.com/tmobile/jazz-installer/wiki/Launch-AWS-RHEL7-Instance-for-Installer)
 
 Installer supports the following scenario:
 * Building stack using existing Jenkins and BitBucket instances: Provide existing Jenkins and Bitbucket instances information to create the rest of the stack.
