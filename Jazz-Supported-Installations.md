@@ -23,7 +23,7 @@ AWS Resources used by the Jazz Framework are as follows:
 
 ## Installation with Existing Jenkins and Bitbucket servers 
 
-Building stack using existing jenkins/BitBucket instances and Provide existing bitbucket/jenkins information to create the rest of the stack.
+Building stack using existing jenkins/BitBucket instances and provide existing bitbucket/jenkins information to create the rest of the stack.
 
 Note: 
 
