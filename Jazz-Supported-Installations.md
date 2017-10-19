@@ -2,7 +2,7 @@
 
 Jazz installer can be used to setup the Framework using the below approach:
 
-* [Installation with existing Jenkins and Bitbucket servers](#installation-with-existing-jenkins-and-bitbucket-servers) - Uses existing Jenkins and Bitbucket Servers (as provided) to build the stack.
+* Installation with existing Jenkins and Bitbucket servers - Uses existing Jenkins and Bitbucket Servers (as provided) to build the stack.
 
 ## AWS Resources 
 
