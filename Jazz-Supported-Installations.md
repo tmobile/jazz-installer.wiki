@@ -36,13 +36,17 @@ In case if you have had to run ./run.py manually, please ensure you have entered
 
 Then follow the prompts:
 
-     Please create the following adminid/password on Jenkins Server before you proceed: jenkinsadmin/jenkinsadmin
-     Please create the following adminid/password on Bitbucket Server before you proceed: jenkins1/jenkinsadmin
-     Press the <ENTER> key to continue...
-     Please provide Jenkins Server ELB URL: jazz121-jenkinselb-249111302.us-east-1.elb.amazonaws.com
-     Please provide Jenkins Server PublicIp: 54.88.1.198
-     Please provide Bitbuckket  Server ELB URL: jazz121-bitbucketelb-1289508647.us-east-1.elb.amazonaws.com
-     Please provide bitbucket Server PublicIp: 54.90.228.149
+	 Please create the following adminid/password on Jenkins Server before you proceed: jenkinsadmin/jenkinsadmin
+	 Please create the following adminid/password on Bitbucket Server before you proceed: jenkins1/jenkinsadmin
+	 Please make sure that you have the ssh login user names of jenkins and bitbucket servers.
+	 Please create jenkinskey.pem and bitbucketkey.pem with private keys of Jenkins and Bitbucket in /home/ec2-user
+	 Press the <ENTER> key to continue...
+	 Please provide Jenkins Server ELB URL: jazzTest-jenkinselb.us-east-1.elb.amazonaws.com
+	 Please provide Jenkins Server PublicIp: XX.XXX.XXX.XXX
+	 Please provide Jenkins SSH login name: ec2-user
+	 Please provide Bitbuckket  Server ELB URL: jazzTest-bitbucketelb.us-east-1.elb.amazonaws.com
+	 Please provide bitbucket Server PublicIp: XX.XXX.XXX.XXX
+	 Please provide bitbucket SSH login name: ec2-user
 
  No further steps are needed and the Installer Wizard will trigger the Installation of the Framework.
 
