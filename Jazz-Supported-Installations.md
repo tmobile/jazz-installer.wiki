@@ -48,6 +48,10 @@ Then follow the prompts:
 	 Please provide Bitbuckket  Server ELB URL: jazzTest-bitbucketelb.us-east-1.elb.amazonaws.com
 	 Please provide bitbucket Server PublicIp: XX.XXX.XXX.XXX
 	 Please provide bitbucket SSH login name: ec2-user
+         Please provide Jenkins Server Security Group Name: sg-xxxxxx
+         Please provide Jenkins Server Subnet: subnet-xxxxx
+         Please provide valid email ID to login to Jazz Application: username@validemail.com
+
 
  No further steps are needed and the Installer Wizard will trigger the Installation of the Framework.
 
