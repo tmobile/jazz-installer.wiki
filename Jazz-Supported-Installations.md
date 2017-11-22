@@ -19,6 +19,7 @@ AWS Resources used by the Jazz Framework are as follows:
     AWS::Lambda
     AWS::S3::Bucket
     AWS::Elasticsearch::Domain
+    AWS::SES   
     
 
 ## Installation with Existing Jenkins and Bitbucket servers 
@@ -27,8 +28,8 @@ Building stack using existing jenkins/BitBucket instances and provide existing b
 
 Note: 
 
-* Please create the following adminid/password on Jenkins Server before you proceed: jenkinsadmin/jenkinsadmin
-* Please create the following adminid/password on Bitbucket Server before you proceed: jenkins1/jenkinsadmin
+* Please create a new or provide a Jenkins user and a Bitbucket user.
+* Please make sure that you provide a jenkins user with 'admin' permission and the bitbucket user with 'create project' permisions.
 * Login to the installer box; create jenkinskey.pem and bitbucketkey.pem with private keys of Jenkins and Bitbucket in /home/ec2-user
 
 In case if you have had to run ./run.py manually, please ensure you have entered first the below prompt:
@@ -37,21 +38,22 @@ In case if you have had to run ./run.py manually, please ensure you have entered
 
 Then follow the prompts:
 
-	 Please create the following adminid/password on Jenkins Server before you proceed: jenkinsadmin/jenkinsadmin
-	 Please create the following adminid/password on Bitbucket Server before you proceed: jenkins1/jenkinsadmin
+	 Please provide Jenkins URL (Please ignore http and port number from URL):jazzTest-jenkinselb.us-east-1.elb.amazonaws.com
+	 Please provide username for Jenkins: jenkinsusername
+	 Please provide password for Jenkins: jenkinspassword
+	 Please provide Jenkins Server PublicIp: XX.XXX.XXX.XXX
+	 Please provide Jenkins SSH login name: ec2-user
+	 Please provide Jenkins Server Security Group Name: sg-xxxxxx
+	 Please provide Jenkins Server Subnet: subnet-xxxxx
+	 Please provide Bitbucket URL (Please ignore http and port number from URL):: jazzTest-bitbucketelb.us-east-1.elb.amazonaws.com
+	 Please provide username for Bitbucket:
+	 Please provide password for Bitbucket:
+	 Please provide bitbucket Server PublicIp: XX.XXX.XXX.XXX
+	 Please provide bitbucket SSH login name: ec2-user
 	 Please make sure that you have the ssh login user names of jenkins and bitbucket servers.
 	 Please create jenkinskey.pem and bitbucketkey.pem with private keys of Jenkins and Bitbucket in /home/ec2-user
 	 Press the <ENTER> key to continue...
-	 Please provide Jenkins Server ELB URL: jazzTest-jenkinselb.us-east-1.elb.amazonaws.com
-	 Please provide Jenkins Server PublicIp: XX.XXX.XXX.XXX
-	 Please provide Jenkins SSH login name: ec2-user
-	 Please provide Bitbuckket  Server ELB URL: jazzTest-bitbucketelb.us-east-1.elb.amazonaws.com
-	 Please provide bitbucket Server PublicIp: XX.XXX.XXX.XXX
-	 Please provide bitbucket SSH login name: ec2-user
-	 Please provide Jenkins Server Security Group Name: sg-xxxxxx
-	 Please provide Jenkins Server Subnet: subnet-xxxxx
 	 Please provide valid email ID to login to Jazz Application: username@validemail.com
-
 
  No further steps are needed and the Installer Wizard will trigger the Installation of the Framework.
 
