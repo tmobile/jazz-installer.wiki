@@ -1,8 +1,8 @@
-# Jazz Supported Installations
+# Jazz Installation Scenarios
 
-Jazz installer can be used to setup the Framework using the below approach:
+Jazz Installer can be used to setup the framework using the below approach:
 
-* Installation with existing Jenkins and Bitbucket servers - Uses existing Jenkins and Bitbucket Servers (as provided) to build the stack.
+* Installation with existing Jenkins and Bitbucket servers - Uses existing Jenkins and Bitbucket Servers to build the stack.
 
 ## AWS Resources 
 
@@ -28,37 +28,30 @@ Building stack using existing jenkins/BitBucket instances and provide existing b
 
 Note: 
 
-* Please create a new or provide a Jenkins user and a Bitbucket user.
-* Please make sure that you provide a jenkins user with 'admin' permission and the bitbucket user with 'create project' permisions.
-* Login to the installer box; create jenkinskey.pem and bitbucketkey.pem with private keys of Jenkins and Bitbucket in /home/ec2-user
+* Installation will require a jenkins user with 'admin' permission.
+* Installation will require a bitbucket user with 'create project' permission.
+* Logon to the installer box; create jenkinskey.pem and bitbucketkey.pem with private keys of Jenkins and Bitbucket in /home/ec2-user
 
 In case if you have had to run ./run.py manually, please ensure you have entered first the below prompt:
 
      Please provide the tag Name to Prefix your Stack(Eg:- jazz10 ): jazz700
 
-Then follow the prompts:
+Then provide input to the following prompts:
 
-	 Please provide Jenkins URL (Please ignore http and port number from URL):jazzTest-jenkinselb.us-east-1.elb.amazonaws.com
-	 Please provide username for Jenkins: jenkinsusername
-	 Please provide password for Jenkins: jenkinspassword
-	 Please provide Jenkins Server PublicIp: XX.XXX.XXX.XXX
-	 Please provide Jenkins SSH login name: ec2-user
+	 Please provide Jenkins host name (Please ignore http and port number from URL): jazzTest-jenkinselb.us-east-1.elb.amazonaws.com
+	 Please provide username for Jenkins (used for execution of Jenkins jobs): jenkinsusername
+	 Please provide password for Jenkins (used for execution of Jenkins jobs): jenkinspassword
+	 Please provide Jenkins Server IP (used for configuring Jenkins plugins): XX.XXX.XXX.XXX
+	 Please provide Jenkins SSH login name (used for configuring Jenkins plugins): ec2-user
 	 Please provide Jenkins Server Security Group Name: sg-xxxxxx
 	 Please provide Jenkins Server Subnet: subnet-xxxxx
-	 Please provide Bitbucket URL (Please ignore http and port number from URL):: jazzTest-bitbucketelb.us-east-1.elb.amazonaws.com
-	 Please provide username for Bitbucket:
-	 Please provide password for Bitbucket:
-	 Please provide bitbucket Server PublicIp: XX.XXX.XXX.XXX
+	 Please provide Bitbucket host name (Please ignore http and port number from URL):: jazzTest-bitbucketelb.us-east-1.elb.amazonaws.com
+	 Please provide username for Bitbucket (used for creating repositories and managing permissions):
+	 Please provide password for Bitbucket (used for creating repositories and managing permissions):
+	 Please provide bitbucket Server IP: XX.XXX.XXX.XXX
 	 Please provide bitbucket SSH login name: ec2-user
-	 Please make sure that you have the ssh login user names of jenkins and bitbucket servers.
-	 Please create jenkinskey.pem and bitbucketkey.pem with private keys of Jenkins and Bitbucket in /home/ec2-user
 	 Press the <ENTER> key to continue...
-	 Please provide valid email ID to login to Jazz Application: username@validemail.com
-
- No further steps are needed and the Installer Wizard will trigger the Installation of the Framework.
-
- Go to Installation Final Step-4.     
-
+	 Please provide valid email ID to login to Jazz Application (provide valid email as you will need to confirm before logging in): username@validemail.com
 
 # Installation - status
   
