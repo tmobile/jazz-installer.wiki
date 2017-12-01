@@ -1,6 +1,4 @@
-
-
-1. Open EC2 in your browser
+1. Open EC2 console in your browser
 https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Instances:sort=instanceState
 
 2. Click on launch Instance button
@@ -13,10 +11,9 @@ https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Instances:sort=insta
 
 7. Click on "Launch" Button
 
-8. Select the appropriate “Existing RSA Key" to later connect via Putty.
+8. Select the appropriate “Existing RSA Key" to later connect via Putty/SSH.
 
-9. Click on “Launch Instances”.
-    This will take some time to launch the instance.
+9. Click on “Launch Instances”. This will take some time to launch the instance.
 
 Once the instance is up and running, provide a proper name to the Instance.
 
@@ -26,4 +23,4 @@ Connect via putty - for which Identify the IP Address of the Instance
 
 Once you login into the RHEL7 installer box, follow the installation instructions.
 
-Return [back](https://github.com/tmobile/jazz-installer/#prerequisites) to Installer documentation. 
+Click [here](https://github.com/tmobile/jazz-installer/#prerequisites) for instructions to resume installation. 
