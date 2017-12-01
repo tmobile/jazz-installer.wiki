@@ -1,41 +1,5 @@
-# Jazz Installation scenarios
+Jazz Installer can setup the framework using existing Jenkins and Bitbucket Instance:
 
-Jazz installer can be used to setup the Framework using below 3 approaches
-
-a) [Scenario 1](#scenario-1---building-full-stack-network-instances-and-the-rest-of-the-stack)- Building full stack (Network, Instances and the rest of the stack) **Note: Currently not supported**
-
-b) [Scenario 2](#scenario-2---building-stack-in-an-existing-network-provide-network-information-to-create-instances-and-the-rest-of-the-stack) - Building stack in an existing Network (provide Network information to create instances and the rest of the stack) **Note: Currently not supported**
-
-c) [Scenario 3](#scenario-3---building-stack-using-existing-jenkinsbitbucket-instancesprovide-existing-bitbucketjenkins-information-to-create-the-rest-of-the-stack) - Building stack using existing jenkins/BitBucket instances(provide existing bitbucket/jenkins information to create the rest of the stack).
-
-## Scenario 1 - Building full stack (Network, Instances and the rest of the stack).
-  Follow the prompts: (Please use only lowercase alphabets & numbers for tag Name. Some of the artifacts are named using this and AWS has restrictions on the name. Please check AWS console if there are artifacts created with this name. If yes please choose another name)
-
- 
-     Please provide the tag Name to Prefix your Stack(Eg:- jazz10 ): jazz123
-     Do you need full stack including network(Y/N): Y
-     
- Note: 
- * If the CIDR already exists, the script will exit with the following message,
- 
-     **cidrcheck command =  aws ec2 describe-subnets --filters Name=cidrBlock,Values=10.0.0.0/16 --output=text > ./cidrexists
-     default CIDR 10.0.0.0/16 already exists. Please try creating the stack again by providing own subnet**
-    
-     
-## Scenario 2 - Building stack in an existing Network (provide Network information to create instances and the rest of the stack)
-1. ./run.py
-
-Follow the prompts:
-
-     Please provide the tag Name to Prefix your Stack(Eg:- jazz10 ): jazz123
-     Do you need full stack including network(Y/N): n
-     Do you have existing Jenkins and Bitbucket Server(Y/N): n
-     We will create Jenkins and Bitbucket Servers using the Network Stack you provided
-     Please have vpc,subnet and cidr blocks handy
-     Please provide VPC id: vpc-e1b9b784
-     Please provide subnet id: subnet-c5caafee
-     Please provide CIDR BLOCK: 172.31.0.0/16
-     
 ## Scenario 3 - Building stack using existing jenkins/BitBucket instances(provide existing bitbucket/jenkins information to create the rest of the stack).
 
 Note: 
