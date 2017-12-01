@@ -13,9 +13,7 @@ Installer supports the following scenario:
 # Prerequisites
 * Create AWS account with permissions/privileges to create the 
   [AWS Resources](#aws-resources) (listed below) in us-east-1 region. 
-* Use RHEL 7 instance as your installer box. More details please refer [here](https://github.com/tmobile/jazz-installer/wiki/Launch-AWS-RHEL7-Instance-for-Installer)
-* SSH to RHEL 7 instance and follow steps with 4 commands
-
+* Use RHEL 7 instance as your installer box. For more details please refer [here](https://github.com/tmobile/jazz-installer/wiki/Launch-AWS-RHEL7-Instance-for-Installer).
     
 # AWS Resources 
     AWS AMIs
