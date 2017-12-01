@@ -1,4 +1,4 @@
-# jazz-installer
+# Jazz-Installer
 Jazz Serverless Development Framework: Installer
 
 For more details on Jazz Serverless Development Framework, please refer [here](https://github.com/tmobile/jazz/wiki).
