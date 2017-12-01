@@ -1,7 +1,7 @@
 # jazz-installer
-Jazz Serverless Development Framework: Developer Preview Installer
+Jazz Serverless Development Framework: Installer
 
-For more details on Jazz Serverless Development Framework, please refer [here](https://github.com/tmobile/jazz-core/wiki).
+For more details on Jazz Serverless Development Framework, please refer [here](https://github.com/tmobile/jazz/wiki).
 
 Installation is a two step process. (Run the commands in below steps)
  1. [Make sure Prerequisites are met](#prerequisites) 
@@ -31,8 +31,9 @@ Installer supports the following scenario:
     AWS::Elasticsearch::Domain
 
 # Limitations
-* We are creating the stack on us-east-1 region. Because us-east-2 has permission issue with s3 Bucket and Cognito resource is not available in us-west-1 region.
-* We have limitation of one stack on a region for an account. (coming soon - this limitation will be removed)
+* Current version runs only on AWS Stack.
+* The stack has been tested only in us-east-1 region. 
+* The stack can currently be hosted in only one region within the AWS account.
 
 # Stack Creation Flow
 Terraform will create the stack with the following AWS resources,
