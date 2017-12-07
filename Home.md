@@ -1,40 +1,19 @@
-# Jazz-Installer
-Jazz Serverless Development Framework: Installer
+# Jazz Installer Overview
+This page describes the steps required for installing Jazz framework. For more details on Jazz Serverless Development Framework, please refer [here](https://github.com/tmobile/jazz/wiki).
 
-For more details on Jazz Serverless Development Framework, please refer [here](https://github.com/tmobile/jazz/wiki).
-
-Installation is a two step process. (Run the commands in below steps)
- 1. [Make sure Prerequisites are met](#prerequisites) 
- 2. [Setup the RHEL 7 server with the installer](https://github.com/tmobile/jazz-installer/wiki/RHEL7-Instance-for-Installer)
-
-Installer supports the following scenario:
-* Building stack using existing Jenkins and BitBucket instances: Provide existing Jenkins and Bitbucket instances information to create the rest of the stack.
+* [Prerequisites](#prerequisites) 
+* [Resources created](#resources)
+* [Supported Scenarios](#scenarios)
+* [Install](#install)
+* [Limitations](#limitations)
 
 # Prerequisites
 * Create AWS account with permissions/privileges to create the 
   [AWS Resources](#aws-resources) (listed below) in us-east-1 region. 
 * Use RHEL 7 instance as your installer box. For more details please refer [here](https://github.com/tmobile/jazz-installer/wiki/Launch-AWS-RHEL7-Instance-for-Installer).
-    
-# AWS Resources 
-    AWS AMIs
-    AWS::ApiGateway
-    AWS::CloudFront
-    AWS::Cognito
-    AWS::DynamoDB
-    AWS::IAM::Policy
-    AWS::EC2::Instance
-    AWS::ElasticLoadBalancing::LoadBalancer
-    AWS::Lambda
-    AWS::S3::Bucket
-    AWS::Elasticsearch::Domain
 
-# Limitations
-* Current version runs only on AWS Stack.
-* The stack has been tested only in us-east-1 region. 
-* The stack can currently be hosted in only one region within the AWS account.
-
-# Stack Creation Flow
-Terraform will create the stack with the following AWS resources,
+# Resources
+Terraform will create the stack with the following AWS resources:
 
     AWS::Cognito
     Cognito_user_pool
@@ -79,4 +58,17 @@ Terraform will create the stack with the following AWS resources,
     AWS::ElasticLoadBalancing::LoadBalancer
     Aws_elb_attachment.jenkins
     Aws_elb_attachment.bitbucket
+
+# Scenarios
+* Building stack in AWS using existing Jenkins and BitBucket instances.
+
+# Install 
+Before proceeding with the installation, make sure [prerequisites](#prerequisites) are met. 
+
+[Setup the RHEL 7 server](https://github.com/tmobile/jazz-installer/wiki/RHEL7-Instance-for-Installer)  with the installer.
+
+# Limitations
+* Current version runs only on AWS Stack.
+* The stack has been tested only in us-east-1 region. 
+* The stack can currently be hosted in only one region within the AWS account.
 
