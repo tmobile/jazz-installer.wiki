@@ -8,6 +8,8 @@ This page describes the steps required for installing Jazz framework. For more d
 * [Limitations](#limitations)
 
 # Prerequisites
+* Installation will require a jenkins user with 'admin' permission to an existing Jenkins instance.
+* Installation will require a bitbucket user with 'Admin' permission to an existing Bitbucket instance.
 * AWS account 
 
 Create an account with permissions/privileges to create the following AWS resources in _us-east-1_ region:
