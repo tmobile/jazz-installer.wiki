@@ -8,9 +8,25 @@ This page describes the steps required for installing Jazz framework. For more d
 * [Limitations](#limitations)
 
 # Prerequisites
-* Create AWS account with permissions/privileges to create the 
-  [AWS Resources](#aws-resources) (listed below) in us-east-1 region. 
-* Use RHEL 7 instance as your installer box. For more details please refer [here](https://github.com/tmobile/jazz-installer/wiki/Launch-AWS-RHEL7-Instance-for-Installer).
+* AWS account 
+
+Create an account with permissions/privileges to create the following AWS resources in _us-east-1_ region:
+
+    AWS AMIs
+    AWS::ApiGateway
+    AWS::CloudFront
+    AWS::Cognito
+    AWS::DynamoDB
+    AWS::IAM::Policy
+    AWS::EC2::Instance
+    AWS::ElasticLoadBalancing::LoadBalancer
+    AWS::Lambda
+    AWS::S3::Bucket
+    AWS::Elasticsearch::Domain
+
+* Installer box 
+
+Create a RHEL 7 instance as your installer box. For more details please refer [here](https://github.com/tmobile/jazz-installer/wiki/Launch-AWS-RHEL7-Instance-for-Installer).
 
 # Resources
 Terraform will create the stack with the following AWS resources:
