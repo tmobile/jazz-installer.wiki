@@ -8,7 +8,7 @@ This page describes the steps required for installing Jazz framework. For more d
 * [Limitations](#limitations)
 
 # Prerequisites
-* Installation will require a jenkins user with 'admin' permission to an existing Jenkins instance.
+* **Jenkins**: Installation will require a jenkins user with 'admin' permission to an existing Jenkins instance.
 * **Bitbucket**: 
    * Installation will require a bitbucket user with 'Admin' permission to an existing Bitbucket instance.
    * Ensure the following addons are installed on the bitbucket server:
@@ -16,7 +16,7 @@ This page describes the steps required for installing Jazz framework. For more d
         * bitbucket-webhooks
         * Bob Swift Atlassian Add-ons - Bitbucket CLI Connector
         * Bitbucket Web Post Hooks Plugin
-* AWS account 
+* **AWS account** 
 
 Ensure you have the IAM keys with sufficient permissions to create the following AWS resources in _us-east-1_ region:
 
