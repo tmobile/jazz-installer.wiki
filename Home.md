@@ -34,7 +34,7 @@ Ensure you have the IAM keys with sufficient permissions to create the following
 
 * Installer box 
 
-Create a RHEL 7 instance as your installer box. For more details please refer [here](https://github.com/tmobile/jazz-installer/wiki/Launch-AWS-RHEL7-Instance-for-Installer).
+Create a RHEL 7 instance as your installer box. For more details please refer [here](https://github.com/tmobile/jazz-installer/wiki/RHEL7-Instance-for-Installer).
 
 # Resources
 Terraform will create the stack with the following AWS resources:
