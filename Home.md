@@ -90,15 +90,23 @@ Terraform will create the stack with the following AWS resources:
 Before proceeding with the installation, make sure [prerequisites](#prerequisites) are met. 
 
 1. SSH to the installer box that you setup [here](#prerequisites).
-1. To install the latest, run the below command to run the installation wizard.
+2. Run the below command to run the installation wizard.
+
+   i. Install latest:
 
 ```
 curl -L https://raw.githubusercontent.com/tmobile/jazz-installer/master/installscripts/terraforminstaller/rhel7Installer.sh -o rhel7Installer.sh && chmod +x rhel7Installer.sh && ./rhel7Installer.sh master && cd ./jazz-installer/installscripts/wizard && ./run.py 
  ```
 
+   ii. Install specific release: Choose a release tag from [here](https://github.com/tmobile/jazz-installer/releases) and update the {release version} tag in the below script and run it:
+
+```
+curl -L https://raw.githubusercontent.com/tmobile/jazz-installer/{release version}/installscripts/terraforminstaller/rhel7Installer.sh -o rhel7Installer.sh && chmod +x rhel7Installer.sh && ./rhel7Installer.sh {release version} && cd ./jazz-installer/installscripts/wizard && ./run.py 
+ ```
+
 3. Follow the installer wizard prompts
 
-   3.1) Provide the prefix for your stack (**Please use only lowercase alphabets & numbers for tag name. Some of the artifacts are named using this information and AWS has restrictions on how we use this tag. Please check AWS console if there are artifacts created with this name. If yes, please choose another name!**)
+   1. Provide the prefix for your stack (**Please use only lowercase alphabets & numbers for tag name. Some of the artifacts are named using this information and AWS has restrictions on how we use this tag. Please check AWS console if there are artifacts created with this name. If yes, please choose another name!**)
 
         Please provide the tag Name to Prefix your Stack(Eg:- jazz10 ): myjazz
 
