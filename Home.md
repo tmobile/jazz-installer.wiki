@@ -92,17 +92,22 @@ Before proceeding with the installation, make sure [prerequisites](#prerequisite
 1. SSH to the installer box that you setup [here](#prerequisites).
 2. Run the below command to run the installation wizard.
 
-   i. Install latest:
+a) Install **latest**:
 
 ```
 curl -L https://raw.githubusercontent.com/tmobile/jazz-installer/master/installscripts/terraforminstaller/rhel7Installer.sh -o rhel7Installer.sh && chmod +x rhel7Installer.sh && ./rhel7Installer.sh master && cd ./jazz-installer/installscripts/wizard && ./run.py 
  ```
 
-   ii. Install specific release: Choose a release tag from [here](https://github.com/tmobile/jazz-installer/releases) and update the {release version} tag in the below script and run it:
+b) Install **specific release**: Choose a release tag from [here](https://github.com/tmobile/jazz-installer/releases) and update the {release version} tag in the below script and run it:
 
 ```
 curl -L https://raw.githubusercontent.com/tmobile/jazz-installer/{release version}/installscripts/terraforminstaller/rhel7Installer.sh -o rhel7Installer.sh && chmod +x rhel7Installer.sh && ./rhel7Installer.sh {release version} && cd ./jazz-installer/installscripts/wizard && ./run.py 
  ```
+
+For example, to install v1.1.2, run the following command:
+```
+curl -L https://raw.githubusercontent.com/tmobile/jazz-installer/v1.1.2/installscripts/terraforminstaller/rhel7Installer.sh -o rhel7Installer.sh && chmod +x rhel7Installer.sh && ./rhel7Installer.sh v1.1.2 && cd ./jazz-installer/installscripts/wizard && ./run.py
+```
 
 3. Follow the installer wizard prompts
 
