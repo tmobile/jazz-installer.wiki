@@ -122,3 +122,90 @@ Terraform will create the stack with the following AWS resources,
     AWS::ElasticLoadBalancing::LoadBalancer
     Aws_elb_attachment.jenkins
     Aws_elb_attachment.bitbucket
+
+# Jenkins Plugins
+List of plugins Jazz Installer will install and configure,
+
+     bouncycastle-api                  bouncycastle API Plugin                                          2.16.1 (2.16.2)
+    pipeline-input-step               Pipeline: Input Step                                             2.7 (2.8)
+    cloudbees-folder                  Folders Plugin                                                   6.0.4 (6.3)
+    branch-api                        Branch API Plugin                                                2.0.10 (2.0.17)
+    structs                           Structs Plugin                                                   1.8 (1.10)
+    docker-commons                    Docker Commons Plugin                                            1.7 (1.11)
+    junit                             JUnit Plugin                                                     1.20 (1.23)
+    antisamy-markup-formatter         OWASP Markup Formatter Plugin                                    1.5
+    pam-auth                          PAM Authentication plugin                                        1.3
+    windows-slaves                    Windows Slaves Plugin                                            1.3.1
+    pipeline-build-step               Pipeline: Build Step                                             2.5 (2.6)
+    display-url-api                   Display URL API                                                  2.0 (2.2.0)
+    docker-workflow                   Docker Pipeline                                                  1.12 (1.14)
+    mailer                            Mailer Plugin                                                    1.20
+    ldap                              LDAP Plugin                                                      1.15 (1.18)
+    token-macro                       Token Macro Plugin                                               2.1 (2.3)
+    external-monitor-job              External Monitor Job Type Plugin                                 1.7
+    icon-shim                         Icon Shim Plugin                                                 2.0.3
+    matrix-auth                       Matrix Authorization Strategy Plugin                             1.6 (2.2)
+    pipeline-model-api                Pipeline: Model API                                              1.1.6 (1.2.5)
+    script-security                   Script Security Plugin                                           1.29 (1.39)
+    matrix-project                    Matrix Project Plugin                                            1.11 (1.12)
+    build-timeout                     build timeout plugin                                             1.18 (1.19)
+    credentials                       Credentials Plugin                                               2.1.14 (2.1.16)
+    ssh-credentials                   SSH Credentials Plugin                                           1.13
+    workflow-step-api                 Pipeline: Step API                                               2.11 (2.14)
+    plain-credentials                 Plain Credentials Plugin                                         1.4
+    git-client                        Git client plugin                                                2.4.6 (2.7.0)
+    credentials-binding               Credentials Binding Plugin                                       1.12 (1.13)
+    timestamper                       Timestamper                                                      1.8.8 (1.8.9)
+    jackson2-api                      Jackson 2 API Plugin                                             2.7.3 (2.8.10.1)
+    scm-api                           SCM API Plugin                                                   2.1.1 (2.2.6)
+    workflow-api                      Pipeline: API                                                    2.17 (2.24)
+    workflow-support                  Pipeline: Supporting APIs                                        2.14 (2.16)
+    github-api                        GitHub API Plugin                                                1.85.1 (1.90)
+    durable-task                      Durable Task Plugin                                              1.14 (1.17)
+    workflow-durable-task-step        Pipeline: Nodes and Processes                                    2.12 (2.17)
+    git-server                        GIT server Plugin                                                1.7
+    resource-disposer                 Resource Disposer Plugin                                         0.6 (0.8)
+    ws-cleanup                        Workspace Cleanup Plugin                                         0.33 (0.34)
+    ant                               Ant Plugin                                                       1.5 (1.7)
+    git                               Git plugin                                                       3.3.0 (3.7.0)
+    gradle                            Gradle Plugin                                                    1.26 (1.28)
+    workflow-cps                      Pipeline: Groovy                                                 2.36 (2.42)
+    pipeline-milestone-step           Pipeline: Milestone Step                                         1.3.1
+    workflow-cps-global-lib           Pipeline: Shared Groovy Libraries                                2.8 (2.9)
+    jquery-detached                   JavaScript GUI Lib: jQuery bundles (jQuery and jQuery UI) plugin 1.2.1
+    ace-editor                        JavaScript GUI Lib: ACE Editor bundle plugin                     1.1
+    workflow-scm-step                 Pipeline: SCM Step                                               2.5 (2.6)
+    pipeline-stage-step               Pipeline: Stage Step                                             2.2 (2.3)
+    github                            GitHub plugin                                                    1.27.0 (1.28.1)
+    workflow-job                      Pipeline: Job                                                    2.12 (2.16)
+    pipeline-stage-view               Pipeline: Stage View Plugin                                      2.8 (2.9)
+    pipeline-graph-analysis           Pipeline Graph Analysis Plugin                                   1.4 (1.6)
+    pipeline-rest-api                 Pipeline: REST API Plugin                                        2.8 (2.9)
+    handlebars                        JavaScript GUI Lib: Handlebars bundle plugin                     1.1.1
+    momentjs                          JavaScript GUI Lib: Moment.js bundle plugin                      1.1.1
+    pipeline-model-extensions         Pipeline: Declarative Extension Points API                       1.1.6 (1.2.5)
+    workflow-multibranch              Pipeline: Multibranch                                            2.15 (2.16)
+    authentication-tokens             Authentication Tokens API Plugin                                 1.3
+    mapdb-api                         MapDB API Plugin                                                 1.0.9.0
+    pipeline-stage-tags-metadata      Pipeline: Stage Tags Metadata                                    1.1.6 (1.2.5)
+    pipeline-model-declarative-agent  Pipeline: Declarative Agent API                                  1.1.1
+    workflow-basic-steps              Pipeline: Basic Steps                                            2.5 (2.6)
+    pipeline-model-definition         Pipeline: Model Definition                                       1.1.6 (1.2.5)
+    workflow-aggregator               Pipeline                                                         2.5
+    github-branch-source              GitHub Branch Source Plugin                                      2.0.6 (2.3.2)
+    pipeline-github-lib               Pipeline: GitHub Groovy Libraries                                1.0
+    subversion                        Subversion Plug-in                                               2.7.2 (2.10.2)
+    ssh-slaves                        SSH Slaves plugin                                                1.20 (1.25)
+    config-file-provider              Config File Provider Plugin                                      2.16.0 (2.16.4)
+    pipeline-npm                      Pipeline NPM Integration Plugin                                  0.9.1 (0.9.2)
+    mercurial                         Mercurial plugin                                                 1.60 (2.2)
+    cloudbees-bitbucket-branch-source Bitbucket Branch Source Plugin                                   2.1.2 (2.2.8)
+    bitbucket                         Bitbucket Plugin                                                 1.1.6-SNAPSHOT (private-0d677cef-zao) (1.1.8)
+    envinject                         Environment Injector Plugin                                      2.1.1 (2.1.5)
+    build-user-vars-plugin            user build vars plugin                                           1.5
+    javadoc                           Javadoc Plugin                                                   1.4
+    jquery                            jQuery plugin                                                    1.11.2-0 (1.12.4-0)
+    extended-choice-parameter         Extended Choice Parameter Plug-In                                0.76
+    aws-java-sdk                      Amazon Web Services SDK                                          1.11.119 (1.11.248)
+    aws-credentials                   CloudBees Amazon Web Services Credentials Plugin                 1.21 (1.23)
+    cloudbees-credentials             CloudBees Credentials Plugin                                     3.3
