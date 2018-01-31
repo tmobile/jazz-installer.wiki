@@ -104,9 +104,9 @@ b) Install **specific release**: Choose a release tag from [here](https://github
 curl -L https://raw.githubusercontent.com/tmobile/jazz-installer/{release version}/installscripts/terraforminstaller/rhel7Installer.sh -o rhel7Installer.sh && chmod +x rhel7Installer.sh && ./rhel7Installer.sh {release version} && cd ./jazz-installer/installscripts/wizard && ./run.py 
  ```
 
-For example, to install v1.1.2, run the following command:
+For example, to install v1.3, run the following command:
 ```
-curl -L https://raw.githubusercontent.com/tmobile/jazz-installer/v1.1.2/installscripts/terraforminstaller/rhel7Installer.sh -o rhel7Installer.sh && chmod +x rhel7Installer.sh && ./rhel7Installer.sh v1.1.2 && cd ./jazz-installer/installscripts/wizard && ./run.py
+curl -L https://raw.githubusercontent.com/tmobile/jazz-installer/v1.3/installscripts/terraforminstaller/rhel7Installer.sh -o rhel7Installer.sh && chmod +x rhel7Installer.sh && ./rhel7Installer.sh v1.3 && cd ./jazz-installer/installscripts/wizard && ./run.py
 ```
 
 3. Follow the installer wizard prompts
