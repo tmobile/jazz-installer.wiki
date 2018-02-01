@@ -8,7 +8,10 @@ This page describes the steps required for installing Jazz framework. For more d
 * [Limitations](#limitations)
 
 # Prerequisites
-* **Jenkins**: Installation will require a jenkins user with 'admin' permission to an existing Jenkins instance.
+* **Jenkins**: Installation will require a Jenkins instance:
+   * You can use your existing instance where you will need to provide a jenkins user with 'admin' permission.
+   * Post release v1.3, you can choose a dockerized Jenkins instance to be created. 
+
 * **Bitbucket**: 
    * Installation will require a bitbucket user with 'Admin' permission to an existing Bitbucket instance.
    * Ensure the following addons are installed on the bitbucket server:
@@ -18,7 +21,7 @@ This page describes the steps required for installing Jazz framework. For more d
         * Bitbucket Web Post Hooks Plugin
 * **AWS account** 
 
-Ensure you have the IAM keys with sufficient permissions to create the following AWS resources in _us-east-1_ region:
+Ensure you have the IAM keys with sufficient permissions to create the following AWS resources in us-east-1/us-west-2:
 
     AWS AMIs
     AWS::ApiGateway
@@ -34,7 +37,7 @@ Ensure you have the IAM keys with sufficient permissions to create the following
 
 * Installer box 
 
-Create a RHEL 7 instance as your installer box. For more details please refer [here](https://github.com/tmobile/jazz-installer/wiki/RHEL7-Instance-for-Installer).
+Create a CentOS instance as your installer box. For more details please refer [here](https://github.com/tmobile/jazz-installer/wiki/RHEL7-Instance-for-Installer).
 
 # Resources
 Terraform will create the stack with the following AWS resources:
@@ -85,6 +88,7 @@ Terraform will create the stack with the following AWS resources:
 
 # Scenarios
 * Building stack in AWS using existing Jenkins and BitBucket instances.
+* Building stack in AWS using an existing BitBucket instance and Jenkins in a container.
 
 # Install 
 Before proceeding with the installation, make sure [prerequisites](#prerequisites) are met. 
@@ -113,12 +117,11 @@ curl -L https://raw.githubusercontent.com/tmobile/jazz-installer/v1.3/installscr
 
    1. Provide the prefix for your stack (**Please use only lowercase alphabets & numbers for tag name. Some of the artifacts are named using this information and AWS has restrictions on how we use this tag. Please check AWS console if there are artifacts created with this name. If yes, please choose another name!**)
 
-        Please provide the tag Name to Prefix your Stack(Eg:- jazz10 ): myjazz
+        Please provide the tag name to prefix your stack(Eg:- jazz10 ): myjazz
 
 Check the status through [Installation status](https://github.com/tmobile/jazz-installer/wiki/Jazz-Supported-Installations#installation---status).
 
 # Limitations
 * Current version runs only on AWS Stack.
-* The stack has been tested only in us-east-1 region. 
-* The stack can currently be hosted in only one region within the AWS account.
+* The stack has been tested only us-east-1 and us-west2 region. 
 
