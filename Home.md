@@ -99,7 +99,7 @@ Before proceeding with the installation, make sure [prerequisites](#prerequisite
 a) Install **latest**:
 
 ```
-curl -L https://raw.githubusercontent.com/tmobile/jazz-installer/master/installscripts/terraforminstaller/rhel7Installer.sh -o rhel7Installer.sh && chmod +x rhel7Installer.sh && ./rhel7Installer.sh master && cd ./jazz-installer/installscripts/wizard && ./run.py 
+curl -L https://raw.githubusercontent.com/tmobile/jazz-installer/master/installscripts/Installer.sh -o Installer.sh && chmod +x Installer.sh && ./Installer.sh master && cd ./jazz-installer/installscripts/wizard && ./run.py 
  ```
 
 b) Install **specific release**: Choose a release tag from [here](https://github.com/tmobile/jazz-installer/releases) and update the {release version} tag in the below script and run it:
