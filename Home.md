@@ -10,7 +10,7 @@ This page describes the steps required for installing Jazz framework. For more d
 # Prerequisites
 * **Jenkins**: Installation will require a Jenkins instance:
    * You can use your existing instance where you will need to provide a jenkins user with 'admin' permission.
-   * Post release v1.3, you can choose a dockerized Jenkins instance to be created. 
+   * Post release v1.3, you can choose to create a Jenkins container as part of the installation. 
 
 * **Bitbucket**: 
    * Installation will require a bitbucket user with 'Admin' permission to an existing Bitbucket instance.
