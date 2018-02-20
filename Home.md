@@ -99,18 +99,18 @@ Before proceeding with the installation, make sure [prerequisites](#prerequisite
 a) Install **latest**:
 
 ```
-curl -L https://raw.githubusercontent.com/tmobile/jazz-installer/master/installscripts/Installer.sh -o Installer.sh && chmod +x Installer.sh && ./Installer.sh master && cd ./jazz-installer/installscripts/wizard && ./run.py 
+curl -L https://raw.githubusercontent.com/tmobile/jazz-installer/master/installscripts/Installer.sh -o Installer.sh && chmod +x Installer.sh && ./Installer.sh master
  ```
 
 b) Install **specific release**: Choose a release tag from [here](https://github.com/tmobile/jazz-installer/releases) and update the {release version} tag in the below script and run it:
 
 ```
-curl -L https://raw.githubusercontent.com/tmobile/jazz-installer/master/installscripts/Installer.sh -o Installer.sh && chmod +x Installer.sh && ./Installer.sh master && cd ./jazz-installer/installscripts/wizard && ./run.py 
+curl -L https://raw.githubusercontent.com/tmobile/jazz-installer/{release version}/installscripts/Installer.sh -o Installer.sh && chmod +x Installer.sh && ./Installer.sh {release version}
 ```
 
 For example, to install v1.3, run the following command:
 ```
-curl -L https://raw.githubusercontent.com/tmobile/jazz-installer/v1.3/installscripts/Installer.sh -o Installer.sh && chmod +x Installer.sh && ./Installer.sh v1.3 && cd ./jazz-installer/installscripts/wizard && ./run.py 
+curl -L https://raw.githubusercontent.com/tmobile/jazz-installer/v1.3/installscripts/Installer.sh -o Installer.sh && chmod +x Installer.sh && ./Installer.sh v1.3  
 ```
 
 For releases older than v1.3, you will need a RHEL based installer box. The install command is:
