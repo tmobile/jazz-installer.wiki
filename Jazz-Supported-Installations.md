@@ -7,7 +7,7 @@ Jazz Installer can be used to setup the framework using the below approach:
 
 ## AWS Resources 
 
-AWS Resources used by the Jazz Framework are as follows:
+Jazz Framework uses the following AWS resources:
 
     AWS AMIs
     AWS::ApiGateway
@@ -24,12 +24,12 @@ AWS Resources used by the Jazz Framework are as follows:
     
 ## Installation with Existing Jenkins and Bitbucket servers 
 
-Building stack using existing jenkins/BitBucket instances and provide existing bitbucket/jenkins information to create the rest of the stack.
+Building stack using existing Jenkins/BitBucket instances and provide existing BitBucket/Jenkins information to create the rest of the stack.
 
 Note: 
 
-* Installation will require a jenkins user with 'admin' permission.
-* Installation will require a bitbucket user with 'create project' permission.
+* Installation will require a Jenkins user with 'admin' permission.
+* Installation will require a BitBucket user with 'create project' permission.
 * Logon to the installer box; create jenkinskey.pem and bitbucketkey.pem with private keys of Jenkins and Bitbucket in /home/ec2-user
 
 In case if you have had to run ./run.py manually, please ensure you have entered first the below prompt:
@@ -77,7 +77,7 @@ Then provide input to the following prompts:
 
 
 # Stack Creation Flow
-Terraform will create the stack with the following AWS resources,
+Terraform will create the stack with the following AWS resources:
 
     AWS::Cognito
     Cognito_user_pool
@@ -124,7 +124,7 @@ Terraform will create the stack with the following AWS resources,
     Aws_elb_attachment.bitbucket
 
 # Jenkins Plugins
-List of plugins Jazz Installer will install and configure,
+List of Jenkins plugins that will be installed and configured:
 
      bouncycastle-api                  bouncycastle API Plugin                                          2.16.1 (2.16.2)
     pipeline-input-step               Pipeline: Input Step                                             2.7 (2.8)
