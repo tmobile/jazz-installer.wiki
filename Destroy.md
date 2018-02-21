@@ -1,10 +1,10 @@
 ## Overview
 
-Jazz cleanup script will delete all the components that got created during the installation process. Please do not destroy your Jazz installer instance (EC2) until you cleanup Jazz's components. However, you may stop this installer instance for later use as required.
+Jazz destroy script will delete all the components that got created during the installation process. Please do not destroy your Jazz installer instance (EC2) until you cleanup Jazz's components. However, you may stop this installer instance for later use as required.
 
 ## Cleanup scripts
 
-Just before you decide to cleanup Jazz, you may login into the Jazz's management console and delete all services that were created using the framework.
+Just before you decide to destroy Jazz, you may login into the Jazz's management console and delete all services that were created using the framework.
 
 Note: We are constantly updating the Jazz Framework - the cleanup script will be in either of the below locations
 * /home/ec2-user/jazz-installer
