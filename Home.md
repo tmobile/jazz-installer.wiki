@@ -1,4 +1,4 @@
-# Jazz Installer Overview
+# Overview
 This page describes the steps required for installing Jazz framework. For more details on Jazz Serverless Development Framework, please refer [here](https://github.com/tmobile/jazz/wiki).
 
 * [Prerequisites](#prerequisites) 
@@ -8,18 +8,18 @@ This page describes the steps required for installing Jazz framework. For more d
 * [Limitations](#limitations)
 
 # Prerequisites
-* **Jenkins**: Installation will require a Jenkins instance:
+* **Jenkins**: Installation will require a Jenkins instance for CI/CD.
    * You can use your existing instance where you will need to provide a jenkins user with 'admin' permission.
    * Post release v1.3, you can choose to create a Jenkins container as part of the installation. 
 
-* **Bitbucket**: 
+* **Bitbucket**: Installation will use Bitbucket for platform and user repositories.
    * Installation will require a bitbucket user with 'Admin' permission to an existing Bitbucket instance.
    * Ensure the following addons are installed on the bitbucket server:
         * Atlassian Universal Plugin Manager Plugin
         * bitbucket-webhooks
         * Bob Swift Atlassian Add-ons - Bitbucket CLI Connector
         * Bitbucket Web Post Hooks Plugin
-* **AWS account** 
+* **AWS account**: Installation will deploy the platform components as well as create user services in AWS. 
 
 Ensure you have the IAM keys with sufficient permissions to create the following AWS resources in us-east-1/us-west-2:
 
@@ -35,9 +35,9 @@ Ensure you have the IAM keys with sufficient permissions to create the following
     AWS::S3::Bucket
     AWS::Elasticsearch::Domain
 
-* Installer box 
+* **Installer box**: Installer box that brings up the Jazz stack.   
 
-Create a CentOS instance as your installer box. For more details please refer [here](https://github.com/tmobile/jazz-installer/wiki/Jazz-Installer).
+   * You can use a CentOS instance as your installer box. To create a new CentOS instance please refer [here](https://github.com/tmobile/jazz-installer/wiki/Jazz-Installer).
 
 # Resources
 Terraform will create the stack with the following AWS resources:
@@ -88,7 +88,7 @@ Terraform will create the stack with the following AWS resources:
 
 # Scenarios
 * Building stack in AWS using existing Jenkins and BitBucket instances.
-* Building stack in AWS using an existing BitBucket instance and Jenkins in a container.
+* Building stack in AWS using an existing BitBucket instance and a Jenkins container.
 
 # Install 
 Before proceeding with the installation, make sure [prerequisites](#prerequisites) are met. 
@@ -128,5 +128,5 @@ Check the status through [Installation status](https://github.com/tmobile/jazz-i
 
 # Limitations
 * Current version runs only on AWS Stack.
-* The stack has been tested only us-east-1 and us-west2 region. 
+* The stack has been tested in AWS us-east-1 and us-west2 region. 
 
