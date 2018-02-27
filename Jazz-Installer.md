@@ -5,7 +5,7 @@ https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Instances:sort=insta
 
 3. Select CentOS instances
 
-4. Select Instance type "t2.micro"
+4. Select Instance type "t2.micro" (If your scenario requires containers, please choose t2.medium/large)
 
 6. Click on "Review and Launch" button 
 
