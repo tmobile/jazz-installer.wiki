@@ -8,6 +8,10 @@ This page describes the steps required for installing Jazz framework. For more d
 * [Limitations](#limitations)
 
 # Prerequisites
+* **Installer box**: Installer box that brings up the Jazz stack.   
+
+   * You can use a CentOS instance as your installer box. To create a new CentOS instance please refer [here](https://github.com/tmobile/jazz-installer/wiki/Jazz-Installer).
+
 * **Jenkins**: Installation will require a Jenkins instance for CI/CD.
    * You can use your existing instance where you will need to provide a jenkins user with 'admin' permission.
    * Post release v1.3, you can choose to create a Jenkins container as part of the installation. 
@@ -34,10 +38,6 @@ Ensure you have the IAM keys with sufficient permissions to create the following
     AWS::Lambda
     AWS::S3::Bucket
     AWS::Elasticsearch::Domain
-
-* **Installer box**: Installer box that brings up the Jazz stack.   
-
-   * You can use a CentOS instance as your installer box. To create a new CentOS instance please refer [here](https://github.com/tmobile/jazz-installer/wiki/Jazz-Installer).
 
 # Resources
 Terraform will create the stack with the following AWS resources:
@@ -96,7 +96,7 @@ Before proceeding with the installation, make sure [prerequisites](#prerequisite
 1. SSH to the installer box that you setup [here](#prerequisites).
 2. Run the below command to run the installation wizard.
 
-a) Install **latest**:
+a) Install **latest**: This can be unstable with pre-release bits in them. 
 
 ```
 curl -L https://raw.githubusercontent.com/tmobile/jazz-installer/master/installscripts/Installer.sh -o Installer.sh && chmod +x Installer.sh && ./Installer.sh master
@@ -113,7 +113,7 @@ For example, to install v1.3, run the following command:
 curl -L https://raw.githubusercontent.com/tmobile/jazz-installer/v1.3/installscripts/Installer.sh -o Installer.sh && chmod +x Installer.sh && ./Installer.sh v1.3  
 ```
 
-For releases older than v1.3, you will need a RHEL based installer box. The install command is:
+For releases **older than v1.3,** you will need a RHEL based installer box. The install command is:
 ```
 curl -L https://raw.githubusercontent.com/tmobile/jazz-installer/{release version}/installscripts/terraforminstaller/rhel7Installer.sh -o rhel7Installer.sh && chmod +x rhel7Installer.sh && ./rhel7Installer.sh {release version} && cd ./jazz-installer/installscripts/wizard && ./run.py 
  ```
