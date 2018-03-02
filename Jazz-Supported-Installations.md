@@ -1,9 +1,10 @@
 # Jazz Installation Scenarios
 
-Jazz Installer can be used to setup the framework using the below approach:
+Jazz can be using one of the following scenarios:
 
-* Installation with existing Jenkins and Bitbucket servers - Uses existing Jenkins and Bitbucket Instances to build the stack.
-* Installation with existing Bitbucket server and a Jenkins container - Uses existing Bitbucket Instance and spins up a Jenkins container to build the stack.
+1.  Installation with existing Jenkins and Bitbucket servers - Uses existing Jenkins and Bitbucket Instances to build the stack.
+1.  Installation with existing Bitbucket server and a Jenkins container - Uses existing Bitbucket Instance and spins up a Jenkins container to build the stack.
+1. Installation with a Gitlab and a Jenkins container - Spins up Gitlab and Jenkins on your installer box requiring no other installations.
 
 ## AWS Resources 
 
@@ -22,7 +23,7 @@ Jazz Framework uses the following AWS resources:
     AWS::Elasticsearch::Domain
     AWS::SES   
     
-## Installation with Existing Jenkins and Bitbucket servers 
+## Installation with existing Jenkins and Bitbucket servers 
 
 Building stack using existing Jenkins/BitBucket instances and provide existing BitBucket/Jenkins information to create the rest of the stack.
 
