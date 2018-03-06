@@ -3,7 +3,7 @@ https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Instances:sort=insta
 
 2. Click on launch Instance button
 
-3. Select CentOS instances
+3. Select CentOS (7.x+) AMI
 
 4. Select Instance type "t2.micro" (If your scenario requires containers, please choose t2.medium/large)
 
