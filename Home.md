@@ -1,5 +1,5 @@
 # Overview
-This page describes the steps required for installing Jazz framework. For more details on Jazz Serverless Development Framework, please refer [here](https://github.com/tmobile/jazz/wiki).
+This page describes the steps required for standing up the Jazz framework within AWS. For more details on the Jazz Serverless Development Framework, please refer [to the wiki](https://github.com/tmobile/jazz/wiki).
 
 * [Prerequisites](#prerequisites) 
 * [Resources created](#resources)
@@ -31,6 +31,9 @@ This page describes the steps required for installing Jazz framework. For more d
   3. **OPTIONAL, ONLY IF USING BITBUCKET: Install atlassian-cli**
       1. `mkdir -p ~/jazz_tmp && wget https://bobswift.atlassian.net/wiki/download/attachments/16285777/atlassian-cli-6.7.1-distribution.zip -O ~/jazz_tmp/atlassian-cli-6.7.1-distribution.zip`
       2. `sudo unzip -o ~/jazz_tmp/atlassian-cli-6.7.1-distribution.zip`
+      
+  4. **Clone Jazz Installer Repo**
+      1. `git clone https://github.com/tmobile/jazz-installer.git`
 
 * **Jenkins Setup**: Installation will require a Jenkins instance for CI/CD.
    * You can use your existing instance where you will need to provide a jenkins user with 'admin' permission.
