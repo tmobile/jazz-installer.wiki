@@ -7,13 +7,14 @@ https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Instances:sort=insta
 
 4. Select Instance type "t2.micro" (If your scenario requires containers, please choose t2.medium/large)
 
-6. Click on "Review and Launch" button 
+5. Click on "Review and Launch" button 
+* If you are targeting [Scenario 3](https://github.com/tmobile/jazz-installer/wiki#scenarios) make sure you open the following ports for the installer to work: 
+ [[https://github.com/tmobile/jazz/blob/master/wiki/images/security%20group%20for%20scenario%203.png|Scenario 3 Ports]]
+6. Click on "Launch" Button
 
-7. Click on "Launch" Button
+7. Select the appropriate “Existing RSA Key" to later connect via Putty/SSH.
 
-8. Select the appropriate “Existing RSA Key" to later connect via Putty/SSH.
-
-9. Click on “Launch Instances”. This will take some time to launch the instance.
+8. Click on “Launch Instances”. This will take some time to launch the instance.
 
 Once the instance is up and running, provide a name to the Instance.
 
