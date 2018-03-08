@@ -20,4 +20,4 @@ Once the instance is up and running, provide a name to the Instance.
 
 Now you can login into the installer box `(ssh -i {your pem key} centos@{Installer IP Address})` and follow the installation instructions.
 
-Click [here](https://github.com/tmobile/jazz-installer/#prerequisites) for instructions to resume installation. 
+Click [here](https://github.com/tmobile/jazz-installer/wiki/#prerequisites) for instructions to resume installation. 
