@@ -10,6 +10,8 @@ https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Instances:sort=insta
 5. Click on "Review and Launch" button 
 * If you are targeting [Scenario 3](https://github.com/tmobile/jazz-installer/wiki#scenarios) make sure you open the following ports for the installer to work: 
  [[https://github.com/tmobile/jazz/blob/master/wiki/images/security%20group%20for%20scenario%203.png|Scenario 3 Ports]]
+* If you are targeting [Scenario 2 or 3](https://github.com/tmobile/jazz-installer/wiki#scenarios) and plan to start/stop instance, assign an Elastic IP so that the stack continues to function when you stop and restart your instance.
+
 6. Click on "Launch" Button
 
 7. Select the appropriate “Existing RSA Key" to later connect via Putty/SSH.
