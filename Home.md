@@ -111,18 +111,23 @@ Before proceeding with the installation, make sure [prerequisites](#prerequisite
 a) Install **latest**: This can be unstable with pre-release bits in them. 
 
 ```
-curl -L https://raw.githubusercontent.com/tmobile/jazz-installer/master/installscripts/Installer.sh -o Installer.sh && chmod +x Installer.sh && ./Installer.sh master
+curl -L https://raw.githubusercontent.com/tmobile/jazz-installer/master/installscripts/Installer.sh -o Installer.sh && chmod +x Installer.sh && ./Installer.sh -b master -v 1
  ```
 
 b) Install **specific release**: Choose a release tag from [here](https://github.com/tmobile/jazz-installer/releases) and update the {release version} tag in the below script and run it:
 
 ```
-curl -L https://raw.githubusercontent.com/tmobile/jazz-installer/{release version}/installscripts/Installer.sh -o Installer.sh && chmod +x Installer.sh && ./Installer.sh {release version}
+curl -L https://raw.githubusercontent.com/tmobile/jazz-installer/{release version}/installscripts/Installer.sh -o Installer.sh && chmod +x Installer.sh && ./Installer.sh -b {release version}
 ```
 
-For example, to install v1.4, run the following command:
+For example, to install v1.4.5, run the following command:
 ```
-curl -L https://raw.githubusercontent.com/tmobile/jazz-installer/v1.4/installscripts/Installer.sh -o Installer.sh && chmod +x Installer.sh && ./Installer.sh v1.4  
+curl -L https://raw.githubusercontent.com/tmobile/jazz-installer/v1.4.5/installscripts/Installer.sh -o Installer.sh && chmod +x Installer.sh && ./Installer.sh -b v1.4.5  
+```
+
+To install v1.4, run the following command:
+```
+curl -L https://raw.githubusercontent.com/tmobile/jazz-installer/v1.4/installscripts/Installer.sh -o Installer.sh && chmod +x Installer.sh && ./Installer.sh v1.4    
 ```
 
 For releases **older than v1.3**, you will need a RHEL based installer box. The install command is:
