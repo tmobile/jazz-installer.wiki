@@ -33,43 +33,43 @@ This page describes the steps required for installing Jazz framework. For more d
 
 Ensure you have the IAM keys with sufficient permissions to create the following AWS resources in us-east-1/us-west-2:
 
-    AWS AMIs
     AWS::ApiGateway
     AWS::CloudFront
     AWS::Cognito
-    AWS::DynamoDB
+    AWS::Elasticsearch
     AWS::IAM::Policy
-    AWS::EC2::Instance
-    AWS::ElasticLoadBalancing::LoadBalancer
+    AWS::Kinesis
     AWS::Lambda
     AWS::S3::Bucket
-    AWS::Elasticsearch::Domain
-
+    
 Note that not all AWS regions support all of these AWS resources yet, and if you pick a region that lacks support for one or more of these resource types the installer will fail. Refer to [the AWS offical region table](https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/) for an up-to-date listing. The installer has been tested in the following regions:
 * us-east-1
 * us-west-2
 
 
 # Resources
-Terraform will create the stack with the following AWS resources:
+Terraform will create a stack with the following AWS resources:
 
+   * AWS::ApiGateway
+       * Aws_api_gateway_rest_api.jazz-dev
+       * Aws_api_gateway_rest_api.jazz-prod
+       * Aws_api_gateway_rest_api.jazz-stag  
+   * AWS::CloudFront
+       * Aws_cloudfront_origin_access_identity.origin_access_identity
+       * Aws_cloudfront_distribution.jazz
    * AWS::Cognito
        * Cognito_user_pool
-   * AWS::EC2::SecurityGroup
-       * Aws_security_group.bitbucketelb
-       * Aws_security_group.jenkins
-       * Aws_security_group.bitbucket
-       * Aws_security_group.jenkinselb
-   * AWS::S3::Bucket
-       * Aws_s3_bucket.cloudfrontlogs
    * AWS::DynamoDB
        * Aws_dynamodb_table.dynamodb-table-stg
        * Aws_dynamodb_table.dynamodb-table-dev
        * Aws_dynamodb_table.dynamodb-table-prod
-   * AWS::ApiGateway
-       * Aws_api_gateway_rest_api.jazz-dev
-       * Aws_api_gateway_rest_api.jazz-prod
-       * Aws_api_gateway_rest_api.jazz-stag
+   * AWS::Elasticsearch::Domain
+       * Aws_elasticsearch_domain
+       * Aws_elasticsearch_domain_policy.elasticsearchdomain_policy
+   * AWS::Kinesis
+       * AWS_Kinesis.events-hub-dev
+       * AWS_Kinesis.events-hub-prod
+       * AWS_Kinesis.events-hub-stg
    * AWS::Lambda
        * Aws_iam_role.lambda_role
    * AWS::S3::Bucket
@@ -77,26 +77,7 @@ Terraform will create the stack with the following AWS resources:
        * Aws_s3_bucket.oab-apis-deployment-stg
        * Aws_s3_bucket.oab-apis-deployment-prod
        * Aws_s3_bucket.jazz-web
-   * AWS::CloudFront
-       * Aws_cloudfront_origin_access_identity.origin_access_identity
-       * Aws_cloudfront_distribution.jazz
-   * AWS::IAM::Policy
-       * Aws_iam_role_policy_attachment.apigatewayinvokefullAccess
-       * Aws_iam_role_policy_attachment.lambdafullaccess
-       * Aws_iam_role_policy_attachment.cloudwatchlogaccess
-   * AWS::ElasticLoadBalancing::LoadBalancer
-       * Aws_elb.bitbucketelb
-       * Aws_elb.jenkinselb
-   * AWS::Elasticsearch::Domain
-       * Aws_elasticsearch_domain
-       * Aws_elasticsearch_domain_policy.elasticsearchdomain_policy
-   * AWS::EC2::Instance
-       * Aws_instance.bitbucketserver
-       * Aws_instance.jenkinsserver
-   * AWS::ElasticLoadBalancing::LoadBalancer
-       * Aws_elb_attachment.jenkins
-       * Aws_elb_attachment.bitbucket
-
+   
 # Scenarios
 * Building stack in AWS using existing Jenkins and BitBucket instances.
 * Building stack in AWS using an existing BitBucket instance and a Jenkins container.
