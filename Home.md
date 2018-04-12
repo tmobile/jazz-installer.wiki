@@ -12,6 +12,8 @@ This page describes the steps required for installing Jazz framework. For more d
 
    * You can use a CentOS (7.x) instance as your installer box. To create a new CentOS instance please refer [here](https://github.com/tmobile/jazz-installer/wiki/Jazz-Installer).
 
+   * Instructions for using other Linux distros as your installer box are here.
+
 * **Jenkins**: Installation will require a Jenkins instance for CI/CD.
    * You can use your existing instance where you will need to provide a jenkins user with 'admin' permission.
    * Post release v1.3, you can choose to run Jenkins in a container as part of the installation. 
