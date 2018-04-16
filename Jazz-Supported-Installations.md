@@ -1,16 +1,15 @@
 # Jazz Installation Scenarios
 
-Jazz can be using one of the following scenarios:
+Jazz can be installed through the following scenarios:
 
-1.  Installation with existing Jenkins and Bitbucket servers - Uses existing Jenkins and Bitbucket Instances to build the stack.
-1.  Installation with existing Bitbucket server and a Jenkins container - Uses existing Bitbucket Instance and spins up a Jenkins container to build the stack.
-1. Installation with a Gitlab and a Jenkins container - Spins up Gitlab and Jenkins on your installer box requiring no other installations.
+1. Installation with existing Jenkins and Bitbucket services - Provisions Jazz stack and connects it with existing Jenkins and Bitbucket services.
+2. Installation with existing Bitbucket service and setting up new Jenkins service (as a container) - Uses existing Bitbucket service and spins up a Jenkins service as a container.
+3. Installation with provisioning new Gitlab and Jenkins services - Spins up Gitlab and Jenkins services as containers on your installer box.
 
 ## AWS Resources 
 
-Jazz Framework uses the following AWS resources:
+Jazz framework uses the following AWS resources:
 
-    AWS AMIs
     AWS::ApiGateway
     AWS::CloudFront
     AWS::Cognito
@@ -23,21 +22,21 @@ Jazz Framework uses the following AWS resources:
     AWS::Elasticsearch::Domain
     AWS::SES   
     
-## Installation with existing Jenkins and Bitbucket servers 
+## Installation with existing Jenkins and Bitbucket services 
 
-Building stack using existing Jenkins/BitBucket instances and provide existing BitBucket/Jenkins information to create the rest of the stack.
+Building stack using existing Jenkins/BitBucket services and provide existing BitBucket/Jenkins information to create the rest of the stack.
 
 Note: 
 
 * Installation will require a Jenkins user with 'admin' permission.
 * Installation will require a BitBucket user with 'create project' permission.
-* Logon to the installer box; create jenkinskey.pem and bitbucketkey.pem with private keys of Jenkins and Bitbucket in /home/ec2-user
+* Logon to the installer box, create jenkinskey.pem and bitbucketkey.pem with private keys of Jenkins and Bitbucket in /home/ec2-user
 
-In case if you have had to run ./run.py manually, please ensure you have entered first the below prompt:
+In case if you have had to run ./run.py manually, please ensure that you have provided information for the prompt below:
 
      Please provide the tag Name to Prefix your Stack(Eg:- jazz10 ): jazz700
 
-Then provide input to the following prompts:
+Then, provide inputs to the following prompts:
 
 	 Please provide Jenkins host name (Please ignore http and port number from URL): jazzTest-jenkinselb.us-east-1.elb.amazonaws.com
 	 Please provide username for Jenkins (used for execution of Jenkins jobs): jenkinsusername
@@ -52,82 +51,74 @@ Then provide input to the following prompts:
 	 Please provide bitbucket Server IP: XX.XXX.XXX.XXX
 	 Please provide bitbucket SSH login name: ec2-user
 	 Press the <ENTER> key to continue...
-	 Please provide valid email ID to login to Jazz Application (provide valid email as you will need to confirm before logging in): username@validemail.com
+	 Please provide valid email ID to login to Jazz Application (provide valid email as you will need to confirm before logging in): usern@email.com
 
-# Installation - status
+## Finding installation status
   
-  Note: Installation logs will be collected in stack_creation.out file. This file can be found in  ~/jazz-installer/.
+  Note: The installer will take around 20-30 min (for a AWS RHEL t2.micro instance) to complete. Installation logs are stored in ~/jazz-installer/stack_creation.out
 
-     A. The installer will take around 20-30mins (for a AWS RHEL T2.micro instance) to complete.
-     
-       a. To ensure Installation completion, please execute the below statement
+  * To ensure that the installation is complete, please execute the following command & verify that you see the line - Installation Completed!!!
 
-              tail -f stack_creation.out | grep 'Installation Completed!!!'
+        tail -f stack_creation.out | grep 'Installation Completed!!!'
+              
+  * To find stack details (Jenkins, Bitbucket, Jazz Web Application URLs), run below
 
-       b. On Installation completion - you should be able to see the below text as response to above command:
-  
-              Installation Completed!!!
+        cat /home/ec2-user/jazz-installer/installscripts/terraform-unix-noinstances-jazz/settings.txt
 
-       c. Then run below statement: to get the Jazz Stack details (Jenkins, Bitbucket, Jazz Web Application URLs)
-
-            cat settings.txt in below directory:
-
-             /home/ec2-user/jazz-installer/installscripts/terraform-unix-noinstances-jazz
-       
-     B. If the installation does not complete in 40 mins or so, please review the nohop.out for any error messages.
+  * If the installation does not complete in ~45 min, please review the nohop.out for any error messages.
 
 
-# Stack Creation Flow
-Terraform will create the stack with the following AWS resources:
+## List of resources created
+Terraform will create the stack with the AWS resources below:
 
     AWS::Cognito
-    Cognito_user_pool
+      Cognito_user_pool
     AWS::EC2::SecurityGroup
-    Aws_security_group.bitbucketelb
-    Aws_security_group.jenkins
-    Aws_security_group.bitbucket
-    Aws_security_group.jenkinselb
+      Aws_security_group.bitbucketelb
+      Aws_security_group.jenkins
+      Aws_security_group.bitbucket
+      Aws_security_group.jenkinselb
     AWS::S3::Bucket
-    Aws_s3_bucket.cloudfrontlogs
+      Aws_s3_bucket.cloudfrontlogs
     AWS::DynamoDB
-    Aws_dynamodb_table.dynamodb-table-stg
-    Aws_dynamodb_table.dynamodb-table-dev
-    Aws_dynamodb_table.dynamodb-table-prod
+      Aws_dynamodb_table.dynamodb-table-stg
+      Aws_dynamodb_table.dynamodb-table-dev
+      Aws_dynamodb_table.dynamodb-table-prod
     AWS::ApiGateway
-    Aws_api_gateway_rest_api.jazz-dev
-    Aws_api_gateway_rest_api.jazz-prod
-    Aws_api_gateway_rest_api.jazz-stag
+      Aws_api_gateway_rest_api.jazz-dev
+      Aws_api_gateway_rest_api.jazz-prod
+      Aws_api_gateway_rest_api.jazz-stag
     AWS::Lambda
-    Aws_iam_role.lambda_role
+      Aws_iam_role.lambda_role
     AWS::S3::Bucket
-    Aws_s3_bucket.oab-apis-deployment-dev
-    Aws_s3_bucket.oab-apis-deployment-stg
-    Aws_s3_bucket.oab-apis-deployment-prod
-    Aws_s3_bucket.jazz-web
+      Aws_s3_bucket.oab-apis-deployment-dev
+      Aws_s3_bucket.oab-apis-deployment-stg
+      Aws_s3_bucket.oab-apis-deployment-prod
+      Aws_s3_bucket.jazz-web
     AWS::CloudFront
-    Aws_cloudfront_origin_access_identity.origin_access_identity
-    Aws_cloudfront_distribution.jazz
+      Aws_cloudfront_origin_access_identity.origin_access_identity
+      Aws_cloudfront_distribution.jazz
     AWS::IAM::Policy
-    Aws_iam_role_policy_attachment.apigatewayinvokefullAccess
-    Aws_iam_role_policy_attachment.lambdafullaccess
-    Aws_iam_role_policy_attachment.cloudwatchlogaccess
+      Aws_iam_role_policy_attachment.apigatewayinvokefullAccess
+      Aws_iam_role_policy_attachment.lambdafullaccess
+      Aws_iam_role_policy_attachment.cloudwatchlogaccess
     AWS::ElasticLoadBalancing::LoadBalancer
-    Aws_elb.bitbucketelb
-    Aws_elb.jenkinselb
+      Aws_elb.bitbucketelb
+      Aws_elb.jenkinselb
     AWS::Elasticsearch::Domain
-    Aws_elasticsearch_domain
-    Aws_elasticsearch_domain_policy.elasticsearchdomain_policy
+      Aws_elasticsearch_domain
+      Aws_elasticsearch_domain_policy.elasticsearchdomain_policy
     AWS::EC2::Instance
-    Aws_instance.bitbucketserver
-    Aws_instance.jenkinsserver
+      Aws_instance.bitbucketserver
+      Aws_instance.jenkinsserver
     AWS::ElasticLoadBalancing::LoadBalancer
-    Aws_elb_attachment.jenkins
-    Aws_elb_attachment.bitbucket
+      Aws_elb_attachment.jenkins
+      Aws_elb_attachment.bitbucket
 
-# Jenkins Plugins
+## List of Jenkins plugins
 List of Jenkins plugins that will be installed and configured:
 
-     bouncycastle-api                  bouncycastle API Plugin                                          2.16.1 (2.16.2)
+    bouncycastle-api                  bouncycastle API Plugin                                          2.16.1 (2.16.2)
     pipeline-input-step               Pipeline: Input Step                                             2.7 (2.8)
     cloudbees-folder                  Folders Plugin                                                   6.0.4 (6.3)
     branch-api                        Branch API Plugin                                                2.0.10 (2.0.17)
