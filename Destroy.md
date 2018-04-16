@@ -10,7 +10,7 @@ Note: We are constantly updating the Jazz Framework - the cleanup script will be
 * /home/ec2-user/jazz-installer
 * /home/ec2-user/jazz-installer/installscripts/wizard
 
-Please execute `./destroy.sh&` in the directory. This will cleanup the entire stack and the logs are sent into stack_deletion.out file.
+Please execute `./destroy.sh &` in the directory. This will cleanup the entire stack and the logs are sent into stack_deletion.out file.
 
       tail -f stack_deletion.out | grep 'Destroy Completed!'
 
