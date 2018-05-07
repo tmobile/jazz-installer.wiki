@@ -1,3 +1,4 @@
+## Launch CentOS7 EC2 Instance
 1. Open EC2 console in your browser
 https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Instances:sort=instanceState
 
@@ -5,10 +6,10 @@ https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Instances:sort=insta
 
 3. Select CentOS (7.x+) AMI
 
-4. Select Instance type "t2.micro" (If your scenario requires containers, please choose t2.medium/large)
+4. Select Instance type "t2.micro" (If you are targeting [Scenario 2 or 3](https://github.com/tmobile/jazz-installer/wiki#scenarios), please choose t2.medium/large)
 
-5. Click on "Review and Launch" button 
-* If you are targeting [Scenario 3](https://github.com/tmobile/jazz-installer/wiki#scenarios) make sure you open the following ports for the installer to work: 
+5. Click on "Review and Launch" button
+* If you are targeting [Scenario 3](https://github.com/tmobile/jazz-installer/wiki#scenarios) make sure you open the following ports for the installer to work:
  [[https://github.com/tmobile/jazz/blob/master/wiki/images/security%20group%20for%20scenario%203.png|Scenario 3 Ports]]
 * If you are targeting [Scenario 2 or 3](https://github.com/tmobile/jazz-installer/wiki#scenarios) and plan to start/stop instance, assign an Elastic IP so that the stack continues to function when you stop and restart your instance.
 
@@ -20,6 +21,18 @@ https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Instances:sort=insta
 
 Once the instance is up and running, provide a name to the Instance.
 
-Now you can login into the installer box `(ssh -i {your pem key} centos@{Installer IP Address})` and follow the installation instructions.
+Now you can login into the installer box `(ssh -i {your pem key} centos@{Installer IP Address})`
 
-Click [here](https://github.com/tmobile/jazz-installer/wiki/#prerequisites) for instructions to resume installation. 
+## Install prerequisites
+
+A helper script to install required tooling on the CentOS7 installer box and clone the `jazz-installer` repo to the installer box has been provided.
+
+1. Run `curl -L https://raw.githubusercontent.com/tmobile/jazz-installer/master/centos7-provision.sh | sh`
+
+If you wish to clone a specific branch of the `jazz-installer` repo with this script, provide the `-ib` flag as shown here:
+* `curl -L https://raw.githubusercontent.com/tmobile/jazz-installer/master/centos7-provision.sh | sh -s -- -ib v1.4.6`
+
+Note: If this script fails, run the script again with the verbose flag set as shown below, and raise a bug with the output.
+* `curl -L https://raw.githubusercontent.com/tmobile/jazz-installer/master/centos7-provision.sh | sh -s -- v 1`
+
+Once provisioning has completed, [continue with the installation](https://github.com/tmobile/jazz-installer/wiki/#prerequisites).
