@@ -24,7 +24,7 @@ Now you can login into the installer box `(ssh -i {your pem key} centos@{Install
 
 ## Install prerequisites
 
-A helper script to install required tooling on the CentOS7 installer box and clone the `jazz-installer` repo to the current directory on the installer box has been provided.
+A helper script has been provided to install required tooling on the CentOS7 installer box and clone the `jazz-installer` repo to the current directory.
 
 1. Run `curl -L https://raw.githubusercontent.com/tmobile/jazz-installer/master/centos7-provision.sh | sh`
 
