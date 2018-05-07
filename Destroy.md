@@ -1,6 +1,6 @@
 ## Overview
 
-Jazz destroy script will execute `terraform destroy` and delete all the AWS resources that got created during the installation process. Please **DO NOT** destroy your Jazz installer instance (EC2) until you cleanup Jazz's components, or the Terraform state file that Terraform uses to keep track of what should be deleted will be destroyed. However, you may stop the installer instance for later use as required.
+The Jazz destroy script will execute `terraform destroy` and delete all the AWS resources that got created during the installation process. Please **DO NOT** destroy your Jazz installer instance (EC2) until you cleanup Jazz's components, or the Terraform state file that Terraform uses to keep track of what should be deleted will be destroyed. However, you may stop the installer instance for later use as required.
 
 ## Cleanup scripts
 
