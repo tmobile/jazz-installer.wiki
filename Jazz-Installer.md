@@ -24,11 +24,11 @@ Now you can login into the installer box `(ssh -i {your pem key} centos@{Install
 
 ## Install prerequisites
 
-A helper script has been provided to install required tooling on the CentOS7 installer box and clone the `jazz-installer` repo to the current directory.
+A helper script has been provided to install required tooling on the CentOS7 installer box and clone the [`jazz-installer`](https://github.com/tmobile/jazz-installer) repo to the current directory.
 
 1. Run `curl -L https://raw.githubusercontent.com/tmobile/jazz-installer/master/centos7-provision.sh | sh`
 
-This will clone the `master` branch of [`jazz-installer`](https://github.com/tmobile/jazz-installer) by default. If you wish to clone a specific branch of the `jazz-installer` repo with this script, provide the `-ib` (installer branch) flag as shown here:
+This will clone the `master` branch of [`jazz-installer`](https://github.com/tmobile/jazz-installer) by default. If you wish to clone a specific branch of the [`jazz-installer`](https://github.com/tmobile/jazz-installer) repo with this script, provide the `-ib` (installer branch) flag as shown here:
 * `curl -L https://raw.githubusercontent.com/tmobile/jazz-installer/master/centos7-provision.sh | sh -s -- -ib v1.4.6`
 
 Note: If this script fails, run the script again with the verbose flag set as shown below, and raise a bug with the output.
