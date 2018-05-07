@@ -6,9 +6,9 @@ The Jazz destroy script will execute `terraform destroy` and delete all the AWS 
 
 Just before you decide to destroy Jazz, you may login into the Jazz's management console and delete all services that were created using the framework.
 
-Note: We are constantly updating the Jazz Framework - the cleanup script will be in either of the below locations
-* /home/ec2-user/jazz-installer
-* /home/ec2-user/jazz-installer/installscripts/wizard
+Note: We are constantly updating the Jazz Framework - the cleanup script will be in either of the below locations in the installer directory:
+* `jazz-installer`
+* `jazz-installer/installscripts/wizard`
 
 Please execute `./destroy.sh &` in the directory. This will cleanup the entire stack and the logs are sent into stack_deletion.out file.
 
