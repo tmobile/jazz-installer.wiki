@@ -34,4 +34,4 @@ This will clone the `master` branch of [`jazz-installer`](https://github.com/tmo
 Note: If this script fails, run the script again with the verbose flag set as shown below, and raise a bug with the output.
 * `curl -L https://raw.githubusercontent.com/tmobile/jazz-installer/master/centos7-provision.sh | sh -s -- v 1`
 
-Once provisioning has completed, [continue with the installation](https://github.com/tmobile/jazz-installer/wiki/#prerequisites).
+Once provisioning has completed, [continue with the installation](https://github.com/tmobile/jazz-installer/wiki/#Install).
