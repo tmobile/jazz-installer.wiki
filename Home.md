@@ -1,5 +1,5 @@
 # Overview
-This page describes the steps required for installing Jazz framework. For more details on Jazz Serverless Development Framework, please refer [here](https://github.com/tmobile/jazz/wiki).
+This page describes the steps required for installing the [Jazz framework](https://github.com/tmobile/jazz), using the [Jazz Installer](https://github.com/tmobile/jazz-installer). For more details on the Jazz Serverless Development Framework, please refer [here](https://github.com/tmobile/jazz/wiki).
 
 * [Prerequisites](#prerequisites)
 * [Resources created](#resources)
