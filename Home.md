@@ -46,6 +46,37 @@ Note that not all AWS regions support all of these AWS resources yet, and if you
 * us-east-1
 * us-west-2
 
+# Resources
+Terraform will create a stack with the following AWS resources:
+
+   * AWS::ApiGateway
+       * Aws_api_gateway_rest_api.jazz-dev
+       * Aws_api_gateway_rest_api.jazz-prod
+       * Aws_api_gateway_rest_api.jazz-stag
+   * AWS::CloudFront
+       * Aws_cloudfront_origin_access_identity.origin_access_identity
+       * Aws_cloudfront_distribution.jazz
+   * AWS::Cognito
+       * Cognito_user_pool
+   * AWS::DynamoDB
+       * Aws_dynamodb_table.dynamodb-table-stg
+       * Aws_dynamodb_table.dynamodb-table-dev
+       * Aws_dynamodb_table.dynamodb-table-prod
+   * AWS::Elasticsearch::Domain
+       * Aws_elasticsearch_domain
+       * Aws_elasticsearch_domain_policy.elasticsearchdomain_policy
+   * AWS::Kinesis
+       * AWS_Kinesis.events-hub-dev
+       * AWS_Kinesis.events-hub-prod
+       * AWS_Kinesis.events-hub-stg
+   * AWS::Lambda
+       * Aws_iam_role.lambda_role
+   * AWS::S3::Bucket
+       * Aws_s3_bucket.oab-apis-deployment-dev
+       * Aws_s3_bucket.oab-apis-deployment-stg
+       * Aws_s3_bucket.oab-apis-deployment-prod
+       * Aws_s3_bucket.jazz-web
+
 # Scenarios
 * Building stack in AWS using existing Jenkins and BitBucket instances.
 * Building stack in AWS using an existing BitBucket instance and a Jenkins container.
