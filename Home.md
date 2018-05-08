@@ -46,7 +46,7 @@ Note that not all AWS regions support all of these AWS resources yet, and if you
 * us-east-1
 * us-west-2
 
-A list of the resources the Terraform installer will create [can be found here], though running `terraform plan` will provide a more detailed and accurate listing.
+A list of the resources the Terraform installer will create [can be found here](Resources), though running `terraform plan` will provide a more detailed and accurate listing.
 
 # Scenarios
 * Building stack in AWS using existing Jenkins and BitBucket instances.
