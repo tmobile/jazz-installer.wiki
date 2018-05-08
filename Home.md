@@ -2,7 +2,6 @@
 This page describes the steps required for installing the [Jazz framework](https://github.com/tmobile/jazz), using the [Jazz Installer](https://github.com/tmobile/jazz-installer). For more details on the Jazz Serverless Development Framework, please refer [here](https://github.com/tmobile/jazz/wiki).
 
 * [Prerequisites](#prerequisites)
-* [Resources created](#resources)
 * [Supported Scenarios](#scenarios)
 * [Install](#install)
 * [Limitations](#limitations)
@@ -10,7 +9,7 @@ This page describes the steps required for installing the [Jazz framework](https
 # Prerequisites
 * **Installer box**: Installer box that brings up the Jazz stack.
 
-   * You can use a CentOS (7.x) instance as your installer box. To create a new CentOS instance please refer [here](https://github.com/tmobile/jazz-installer/wiki/Jazz-Installer).
+   * You can use a CentOS (7.x) instance as your installer box. To create a new CentOS instance please refer [here](Jazz-Installer).
 
 * **Jenkins**: Installation will require a Jenkins instance for CI/CD.
    * You can use your existing instance where you will need to provide a jenkins user with 'admin' permission.
@@ -83,7 +82,7 @@ Before proceeding with the installation, make sure [prerequisites](#prerequisite
 
         Please provide the tag name to prefix your stack(Eg:- jazz10 ): myjazz
 
-Check the status through [Installation status](https://github.com/tmobile/jazz-installer/wiki/Jazz-Supported-Installations#installation---status).
+Check the status through [Installation status](Jazz-Supported-Installations#installation---status).
 
 # Limitations
 * Current version runs only on AWS Stack.
