@@ -13,7 +13,7 @@ destroy.sh all
 ```
 
 If for some reason you wish to tear down all of Jazz's AWS resources _**but**_ want to leave existing Lambda
-functions untouched, run:
+functions untouched, instead run:
 ```
 destroy.sh frameworkonly
 ```
