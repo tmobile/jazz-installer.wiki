@@ -68,7 +68,13 @@ Before proceeding with the installation, make sure [prerequisites](#prerequisite
     ```
     git clone -b master https://github.com/tmobile/jazz-installer.git
     ```
-3. `cd` into the `jazz-installer` repo and run the installer wizard script:
+3.  Export your AWSCLI credentials as environment variables if you have not already done so 
+    (if these are not defined the install script will ask for them):
+    ```
+    export AWS_ACCESS_KEY_ID=<YOUR_ACCESS_KEY>
+    export AWS_SECRET_ACCESS_KEY=<YOUR_SECRET_KEY>
+    ```
+4. `cd` into the `jazz-installer` repo and run the installer wizard script:
     ```
     sh Installer.sh
     ```
@@ -76,7 +82,7 @@ Before proceeding with the installation, make sure [prerequisites](#prerequisite
     ```
     sh Installer.sh -b v1.4.6
     ```
-4. Follow the installer wizard prompts.
+5. Follow the installer wizard prompts.
 
    1. You will be asked to provide a prefix for your stack (**Please use only lowercase alphabets & numbers for tag name. Some of the artifacts are named using this information and AWS has restrictions on how we use this tag. DO NOT run the installer on top of an existing installation without first destroying the existing installation**)
 
