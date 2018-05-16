@@ -6,13 +6,13 @@ The Jazz destroy script will execute `terraform destroy` and delete all the AWS 
 
 Just before you decide to destroy Jazz, you may login into the Jazz's management console and delete all services that were created using the framework.
 
-To tear down your jazz install, `cd` into the `jazz-installer` directory you ran the installer from and 
+To tear down your _**entire**_ jazz install, `cd` into the `jazz-installer` directory you ran the installer from and 
 run:
 ```
 destroy.sh all
 ```
 
-If for some reason you wish to tear down all of Jazz's AWS resources but wish to leave existing Lambda
+If for some reason you wish to tear down all of Jazz's AWS resources _**but**_ want to leave existing Lambda
 functions untouched, run:
 ```
 destroy.sh frameworkonly
