@@ -13,7 +13,7 @@ This page describes the steps required for installing the [Jazz framework](https
 
 * **Jenkins**: Installation will require a Jenkins instance for CI/CD.
    * You can use your existing instance where you will need to provide a jenkins user with 'admin' permission.
-   * Post release v1.3, you can choose to run Jenkins in a container as part of the installation.
+   * You can choose to run Jenkins in a container as part of the installation.
 
 * **Git SCM**: As part of the installation, you can choose Bitbucket or Gitlab as your SCM for platform and user repositories.
 
@@ -40,7 +40,6 @@ Ensure you have the IAM keys with sufficient permissions to create the following
     AWS::Kinesis
     AWS::Lambda
     AWS::S3::Bucket
-    AWS::CloudFormation
 
 Note that not all AWS regions support all of these AWS resources yet, and if you pick a region that lacks support for one or more of these resource types the installer will fail. Refer to [the AWS offical region table](https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/) for an up-to-date listing. The installer has been tested in the following regions:
 * us-east-1
