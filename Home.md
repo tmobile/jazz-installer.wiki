@@ -34,6 +34,7 @@ Ensure you have the IAM keys with sufficient permissions to create the following
 
     AWS::ApiGateway
     AWS::CloudFront
+    AWS::CloudFormation
     AWS::Cognito
     AWS::Elasticsearch
     AWS::IAM::Policy
@@ -54,40 +55,35 @@ A list of the resources the Terraform installer will create [can be found here](
 
 # Install
 
-### NOTE: For releases prior to 1.3, the subsequent instructions will not work and you will need to run the following command from a RHEL installer box instead:
-
-```
-curl -L https://raw.githubusercontent.com/tmobile/jazz-installer/{release version}/installscripts/terraforminstaller/rhel7Installer.sh -o rhel7Installer.sh && chmod +x rhel7Installer.sh && ./rhel7Installer.sh {release version} && cd ./jazz-installer/installscripts/wizard && ./run.py
- ```
-
-Before proceeding with the installation, make sure [prerequisites](#prerequisites) are met.
+Before proceeding with the installation, make sure [prerequisites](#prerequisites) are met. 
 
 1. If you are not already SSH'ed into to the installer box that you setup [here](#prerequisites), do so.
-2. Clone the desired [`jazz-installer`](https://github.com/tmobile/jazz-installer) release branch. `master` is recommended.
-   **NOTE:** If you used the provided CentOS setup script in a previous step, this has already been done for you, skip this step
-    ```
-    git clone -b master https://github.com/tmobile/jazz-installer.git
-    ```
-3.  Export your AWSCLI credentials as environment variables if you have not already done so 
-    (if these are not defined the install script will ask for them):
+
+1(a). (Optional) Export your AWSCLI credentials as environment variables if you have not already done so:
     ```
     export AWS_ACCESS_KEY_ID=<YOUR_ACCESS_KEY>
     export AWS_SECRET_ACCESS_KEY=<YOUR_SECRET_KEY>
     ```
-4. `cd` into the `jazz-installer` repo and run the installer wizard script:
-    ```
-    sh Installer.sh
-    ```
-    1. By default, the installer will install the `master` release of [Jazz](https://github.com/tmobile/jazz). If you would like to install a specific release, specify the `-b` flag:
-    ```
-    sh Installer.sh -b v1.4.6
-    ```
-5. Follow the installer wizard prompts.
+2. Run the below command to start the installation: 
+
+a. Install **latest**: This can be unstable with pre-release bits in them:
+
+`curl -L https://raw.githubusercontent.com/tmobile/jazz-installer/master/centos7-provision.sh | sh -s -- -ib master && cd jazz-installer && sh Installer.sh -b master`
+
+b. Install **specific** release: Choose a release tag from [here](https://github.com/tmobile/jazz-installer/releases) and replace the {relver} tag in the below script and run it:
+
+`curl -L https://raw.githubusercontent.com/tmobile/jazz-installer/{relver}/centos7-provision.sh | sh -s -- -ib {relver} && cd jazz-installer && sh Installer.sh -b {relver}`
+
+3. Follow the installer wizard prompts.
 
    1. You will be asked to provide a prefix for your stack (**Please use only lowercase alphabets & numbers for tag name. Some of the artifacts are named using this information and AWS has restrictions on how we use this tag. DO NOT run the installer on top of an existing installation without first destroying the existing installation**)
-
-        Please provide the tag name to prefix your stack(Eg:- jazz10 ): myjazz
-
+```
+        Please provide a prefix for your stack (limited to 13 characters)(eg: myjazz) :myjazz
+```
+  2. You will be asked to provide an admin email address that will be used to manage Jazz
+```
+        Please provide admin email address (will be used to login into Jazz):
+```
 Check the status through [Installation status](Jazz-Supported-Installations#installation---status).
 
 # Limitations
