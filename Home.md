@@ -60,21 +60,22 @@ Before proceeding with the installation, make sure [prerequisites](#prerequisite
 1. If you are not already SSH'ed into to the installer box that you setup [here](#prerequisites), do so.
 
 1(a). (Optional) Export your AWSCLI credentials as environment variables if you have not already done so:
-    ```
+
+```
     export AWS_ACCESS_KEY_ID=<YOUR_ACCESS_KEY>
     export AWS_SECRET_ACCESS_KEY=<YOUR_SECRET_KEY>
-    ```
+```
 2. Run the below command to start the installation: 
 
 a. Install **latest**: This can be unstable with pre-release bits in them:
 
 `curl -L https://raw.githubusercontent.com/tmobile/jazz-installer/master/centos7-provision.sh | sh -s -- -ib master && cd jazz-installer && sh Installer.sh -b master`
 
-b. Install **specific** release: Choose a release tag from [here](https://github.com/tmobile/jazz-installer/releases) and replace the {relver} tag in the below script and run it:
+b. Install **specific** release: Choose a release tag from [here](https://github.com/tmobile/jazz-installer/releases) and replace the {relver} tag in the command below and run it:
 
 `curl -L https://raw.githubusercontent.com/tmobile/jazz-installer/{relver}/centos7-provision.sh | sh -s -- -ib {relver} && cd jazz-installer && sh Installer.sh -b {relver}`
 
-3. Follow the installer wizard prompts.
+3. Follow the installer wizard prompts:
 
    1. You will be asked to provide a prefix for your stack (**Please use only lowercase alphabets & numbers for tag name. Some of the artifacts are named using this information and AWS has restrictions on how we use this tag. DO NOT run the installer on top of an existing installation without first destroying the existing installation**)
 ```
