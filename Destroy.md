@@ -6,7 +6,7 @@ The Jazz destroy script will execute `terraform destroy` and delete all the AWS 
 
 If you haven't already, setup your AWS profile running the steps below:
 ```
-aws configure (follow the prompts to provide your AWS Keys)
+aws configure
 aws configure set preview.cloudfront true
 ```
 
