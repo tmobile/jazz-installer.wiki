@@ -81,17 +81,10 @@ For example, to install v1.5, your command would be:
 
 3. Follow the installer wizard prompts:
 
-   1. You will be asked to provide a prefix for your stack (**Please use only lowercase alphabets & numbers for tag name. Some of the artifacts are named using this information and AWS has restrictions on how we use this tag. DO NOT run the installer on top of an existing installation without first destroying the existing installation**)
+   1. You will be asked to provide a prefix for your stack (**Please use only lowercase alphabets & numbers for tag name. Some of the artifacts are named using this information and AWS has restrictions on how we use this tag. DO NOT run the installer on top of an existing installation without first destroying the existing installation**).
 
-```
-        Please provide a prefix for your stack (limited to 13 characters)(eg: myjazz) :myjazz
-```
+   1. You will be asked to provide an admin email address that will be used to manage Jazz.
 
-   1. You will be asked to provide an admin email address that will be used to manage Jazz
-
-```
-        Please provide admin email address (will be used to login into Jazz):
-```
 Check the status through [Installation status](Jazz-Supported-Installations#installation---status).
 
 # Limitations
