@@ -33,8 +33,8 @@ This page describes the steps required for installing the [Jazz framework](https
 Ensure you have the IAM keys with sufficient permissions to create the following AWS resources in us-east-1/us-west-2:
 
     AWS::ApiGateway
-    AWS::CloudFront
     AWS::CloudFormation
+    AWS::CloudFront
     AWS::Cognito
     AWS::Elasticsearch
     AWS::IAM::Policy
