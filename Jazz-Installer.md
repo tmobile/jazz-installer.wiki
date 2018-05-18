@@ -3,9 +3,9 @@
 
 2. Click on the Launch Instance button
 
-3. Select a CentOS (7.x+) AMI
+3. Select a CentOS (7.x+) AMI (We recommend `chef-highperf-centos7-201711290007 (ami-0036ab7a)`)
 
-4. Select a "t2.micro" instance type (If you are targeting [Scenario 2 or 3](https://github.com/tmobile/jazz-installer/wiki#scenarios), we recommend a `t2.large` instance, as the Java-based Jenkins and Gitlab containers will require that.)
+4. Select a "t2.micro" instance type (If you are targeting [Scenario 2 or 3](https://github.com/tmobile/jazz-installer/wiki#scenarios), we recommend a `t2.large` instance, as Jenkins and Gitlab containers will require that.)
 
 5. Click on the "Review and Launch" button
 * If you are targeting [Scenario 3](https://github.com/tmobile/jazz-installer/wiki#scenarios) make sure you open the following ports for the installer to work:
