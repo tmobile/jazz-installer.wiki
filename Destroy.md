@@ -26,7 +26,5 @@ Logs will be placed in `stack_deletion.out` in the same directory.
 
 ## Manual cleanup (for the services that you would have created)
 
-### TODO If we can document a process to delete these, we can automate it.
-
 After destroying the Jazz installation, there are CloudFormation stacks (one per service) that will not be cleaned up if you chose the option `frameworkonly`. If you want to delete them later, please search for cloud formation stacks starting with the stack name (that is given during the installation). Select and delete each one of the cloud formation stacks starting with stack name which looks like _{jazz_stack_name}-{service}-dev/stg/prod_.
 
