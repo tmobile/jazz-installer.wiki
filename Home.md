@@ -57,7 +57,7 @@ A list of the resources the Terraform installer will create [can be found here](
 
 Before proceeding with the installation, make sure [prerequisites](#prerequisites) are met. 
 
-1. If you are not already SSH'ed into to the installer box that you setup [here](#prerequisites), do so.
+1. If you are not already SSH'ed into to the installer box that you setup [here](https://github.com/tmobile/jazz-installer/wiki/Jazz-Installer), do so.
 
 1(a). (Optional) Export your AWSCLI credentials as environment variables if you have not already done so:
 
