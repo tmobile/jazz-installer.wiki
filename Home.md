@@ -75,6 +75,9 @@ b. Install **specific** release: Choose a release tag from [here](https://github
 
 `curl -L https://raw.githubusercontent.com/tmobile/jazz-installer/{relver}/centos7-provision.sh | sh -s -- -ib {relver} && cd jazz-installer && sh Installer.sh -b {relver}`
 
+For example, to install v1.5, your command would be:
+`curl -L https://raw.githubusercontent.com/tmobile/jazz-installer/v1.5/centos7-provision.sh | sh -s -- -ib v1.5 && cd jazz-installer && sh Installer.sh -b v1.5`
+
 3. Follow the installer wizard prompts:
 
    1. You will be asked to provide a prefix for your stack (**Please use only lowercase alphabets & numbers for tag name. Some of the artifacts are named using this information and AWS has restrictions on how we use this tag. DO NOT run the installer on top of an existing installation without first destroying the existing installation**)
