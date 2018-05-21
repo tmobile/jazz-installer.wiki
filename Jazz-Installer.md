@@ -8,7 +8,8 @@
 4. Select a "t2.micro" instance type (If you are targeting [Scenario 2 or 3](https://github.com/tmobile/jazz-installer/wiki#scenarios), we recommend a `t2.large` instance, as Jenkins and Gitlab containers will require that.)
 
 5. Click on the "Review and Launch" button
-* If you are targeting [Scenario 3](https://github.com/tmobile/jazz-installer/wiki#scenarios) make sure you open the following ports for the installer to work:
+* If you are targeting [Scenario 3](https://github.com/tmobile/jazz-installer/wiki#scenarios) make sure you open the following ports for the installer to work: 22, 80, 443, 2200, 2201, 8080, 8081. 
+
  [[https://github.com/tmobile/jazz/blob/master/wiki/images/security%20group%20for%20scenario%203.png|Scenario 3 Ports]]
 * If you are targeting [Scenario 2 or 3](https://github.com/tmobile/jazz-installer/wiki#scenarios) and plan to start/stop instance, assign an Elastic IP so that the stack continues to function when you stop and restart your instance.
 
