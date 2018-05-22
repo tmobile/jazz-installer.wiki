@@ -5,7 +5,7 @@
 
 3. Select a CentOS (7.x+) AMI (We recommend `chef-highperf-centos7-201711290007 (ami-0036ab7a)`)
 
-4. Select a "t2.micro" instance type (If you are targeting [Scenario 2 or 3](https://github.com/tmobile/jazz-installer/wiki#scenarios), we recommend a `t2.large` instance, as Jenkins and Gitlab containers will require that.)
+4. Select a "t2.micro" instance type (If you are targeting [Scenario 2 or 3](https://github.com/tmobile/jazz-installer/wiki#scenarios), we recommend a `t2.large` instance, as Jenkins and Gitlab containers will require that. Also choose 20+GB of hard disk space for your git repos as well as Jenkins jobs.)
 
 5. Click on the "Review and Launch" button
 * If you are targeting [Scenario 3](https://github.com/tmobile/jazz-installer/wiki#scenarios) make sure you open the following ports for the installer to work: 22, 80, 443, 2200, 2201, 8080, 8081. 
