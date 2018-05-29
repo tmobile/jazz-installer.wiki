@@ -102,6 +102,7 @@ Please use the following values for checking out Jazz
 
 You can also run `tail -20 stack_creation.out` inside the `jazz-installer` directory to find the details to administer Jazz.
  
+Follow the post-install steps covered [here](https://github.com/tmobile/jazz-installer/wiki/Post-Install) before starting to use Jazz.
 
 # Limitations
 * Current version runs only on AWS Stack.
