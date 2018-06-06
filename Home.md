@@ -73,11 +73,11 @@ a. Install **latest**: This can be unstable with pre-release bits in them:
 
 b. Install **specific** release: Choose a release tag from [here](https://github.com/tmobile/jazz-installer/releases) and replace the {relver} tag in the command below and run it:
 
-`curl -L https://raw.githubusercontent.com/tmobile/jazz-installer/{relver}/centos7-provision.sh | sh -s -- -ib {relver} && cd jazz-installer && sh Installer.sh -b {relver}`
+`(ver={relver}; curl -L https://raw.githubusercontent.com/tmobile/jazz-installer/$ver/centos7-provision.sh | sh -s -- -ib $ver && cd jazz-installer && sh Installer.sh -b $ver)`
 
-For example, to install v1.5, your command would be:
+For example, to install v1.6, your command would be:
 
-`curl -L https://raw.githubusercontent.com/tmobile/jazz-installer/v1.5/centos7-provision.sh | sh -s -- -ib v1.5 && cd jazz-installer && sh Installer.sh -b v1.5`
+`(ver=v1.6; curl -L https://raw.githubusercontent.com/tmobile/jazz-installer/$ver/centos7-provision.sh | sh -s -- -ib $ver && cd jazz-installer && sh Installer.sh -b $ver)`
 
 3. Follow the installer wizard prompts:
 
