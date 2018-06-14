@@ -12,8 +12,8 @@ This page describes the steps required for installing the [Jazz framework](https
    * You can use a CentOS (7.x) instance as your installer box. To create a new CentOS instance please refer [here](Jazz-Installer).
 
 * **Jenkins**: Installation will require a Jenkins instance for CI/CD.
-   * You can use your existing instance where you will need to provide a jenkins user with 'admin' permission.
-   * You can choose to run Jenkins in a container as part of the installation.
+   * If you plan to use an existing instance you will need to provide a jenkins user with 'admin' permissions.
+   * if you do not use an existing instance, a Jenkins container will be stood up as part of the installation.
 
 * **Git SCM**: As part of the installation, you can choose Bitbucket or Gitlab as your SCM for platform and user repositories.
 
@@ -57,9 +57,9 @@ A list of the resources the Terraform installer will create [can be found here](
 
 Before proceeding with the installation, make sure [prerequisites](#prerequisites) are met. 
 
-1. If you are not already SSH'ed into to the installer box that you setup [here](https://github.com/tmobile/jazz-installer/wiki/Jazz-Installer), do so.
+1. If have not already SSH'ed into to the installer box that you set up [here](https://github.com/tmobile/jazz-installer/wiki/Jazz-Installer), do so.
 
-1(a). (Optional) Export your AWSCLI credentials as environment variables if you have not already done so:
+1(a). (Optional) Export your AWSCLI credentials as environment variables if you have not already done so. If the credentials are not detected in the environment you will be asked for them later:
 
 ```
     export AWS_ACCESS_KEY_ID=<YOUR_ACCESS_KEY>
