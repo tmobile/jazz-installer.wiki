@@ -6,4 +6,4 @@
 ##### Q:  How can I invite users to register with my Jazz Instance?
 
 ##### Q:  Can I put my Installer box to sleep when not using Jazz?
-##### A: Yes. Just remember that if you delete the Git repo you installed Jazz from it will nuke you Terraform statefile, and you will not be able to destroy the stack. Because we are (mis)using Terraform backup your `.tfstate` is not sufficient. That will be fixed, but in the meantime we strongly recommend you retain the entire Git folder you ran the installer from. 
+###### A: Yes. Just remember that if you delete the Git repo you installed Jazz from it will nuke you Terraform statefile, and you will not be able to destroy the stack. Because we are (mis)using Terraform backup your `.tfstate` is not sufficient. That will be fixed, but in the meantime we strongly recommend you retain the entire Git folder you ran the installer from. 
