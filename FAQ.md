@@ -1,5 +1,5 @@
 ##### Q: What configuration is recommended for Scenario 3?
-##### A: We test with and recommend a `xlarge` CentOS7 AMI. We are working on supporting other AMI types and smaller instances.
+###### A: We test with and recommend a `xlarge` CentOS7 AMI. We are working on supporting other AMI types and smaller instances.
 
 ##### Q:  What types of services can I create using Jazz?
 
