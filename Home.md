@@ -66,7 +66,7 @@ Before proceeding with the installation, make sure [prerequisites](#prerequisite
     export AWS_ACCESS_KEY_ID=<YOUR_ACCESS_KEY>
     export AWS_SECRET_ACCESS_KEY=<YOUR_SECRET_KEY>
 ```
-2. Run the below command to start the installation: 
+2. Run the below command to start the installation (if you are looking to enable optional features like code quality, use the command listed [here](https://github.com/tmobile/jazz-installer/wiki/FAQ#q-how-do-i-enable-code-quality-and-vulnerability-scanning-in-jazz): 
 
 a. Install **latest**: This can be unstable with pre-release bits in them:
 
