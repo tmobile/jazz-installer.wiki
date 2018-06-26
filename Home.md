@@ -76,7 +76,7 @@ b. Install **specific** release: Choose a release tag from [here](https://github
 
 `(ver={relver}; curl -L https://raw.githubusercontent.com/tmobile/jazz-installer/$ver/centos7-provision.sh | sh -s -- -ib $ver && cd jazz-installer && sh Installer.sh -b $ver)`
 
-For example, to install v1.6, your command would be:
+For example, to install _v1.6_, your command would be:
 
 `(ver=v1.6; curl -L https://raw.githubusercontent.com/tmobile/jazz-installer/$ver/centos7-provision.sh | sh -s -- -ib $ver && cd jazz-installer && sh Installer.sh -b $ver)`
 
