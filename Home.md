@@ -76,7 +76,7 @@ b. Install **specific** release: Choose a release tag from [here](https://github
 
 `(ver={relver}; curl -L https://raw.githubusercontent.com/tmobile/jazz-installer/$ver/centos7-provision.sh | sh -s -- -ib $ver && cd jazz-installer && sh Installer.sh -b $ver)`
 
-For example, to install _v1.6_, your command would be:
+For example, to install **v1.6**, your command would be:
 
 `(ver=v1.6; curl -L https://raw.githubusercontent.com/tmobile/jazz-installer/$ver/centos7-provision.sh | sh -s -- -ib $ver && cd jazz-installer && sh Installer.sh -b $ver)`
 
@@ -107,4 +107,3 @@ Follow the post-install steps covered [here](https://github.com/tmobile/jazz-ins
 
 # Limitations
 * Current version runs only on AWS Stack.
-* The only AWS regions supported for deployment are us-east-1 and us-west2 region.
