@@ -2,6 +2,10 @@
 We test with and recommend an `xlarge` CentOS7 AMI. We are working on supporting other AMI types and smaller instances.
 
 ##### Q:  What types of services can I create using Jazz?
+You can create:
+1. RESTful API's
+2. AWS Lambda functions (schedule based too!)
+3. Web applications 
 
 ##### Q:  How can I invite users to register with my Jazz Instance?
 
