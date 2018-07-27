@@ -36,6 +36,7 @@ Ensure you have the IAM keys with sufficient permissions to create the following
     AWS::CloudFormation
     AWS::CloudFront
     AWS::Cognito
+    AWS::DynamoDB    
     AWS::ECR
     AWS::Elasticsearch
     AWS::IAM::Policy
