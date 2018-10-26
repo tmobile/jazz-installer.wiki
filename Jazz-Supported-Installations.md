@@ -194,7 +194,7 @@ List of Jenkins plugins that will be installed and configured:
     pipeline-npm                      Pipeline NPM Integration Plugin                                  0.9.1 (0.9.2)
     mercurial                         Mercurial plugin                                                 2.4
     cloudbees-bitbucket-branch-source Bitbucket Branch Source Plugin                                   2.1.2 (2.2.8)
-    bitbucket                         Bitbucket Plugin                                                 1.1.6-SNAPSHOT (private-0d677cef-zao) (1.1.8)
+    bitbucket                         Bitbucket Plugin                                                 1.1.8
     envinject                         Environment Injector Plugin                                      2.1.1 (2.1.5)
     build-user-vars-plugin            user build vars plugin                                           1.5
     javadoc                           Javadoc Plugin                                                   1.4
