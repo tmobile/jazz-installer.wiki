@@ -9,7 +9,7 @@ The installer is made up of 3 main layers, which are invoked in sequence:
 ## Python wizard
 This is what is invoked by the user by running Installer.sh (old installer) and Installer.py (new installer). this should consist entirely of Python3 code and no shell scripts, but currently consists of a mixture of Python2 and shell scripts.
 
-This layer is where all user input is collected. [installscripts/jazz-terraform-unix-noinstances/terraform.tfvars](installscripts/jazz-terraform-unix-noinstances/terraform.tfvars) is updated with the collected and computed inputs, and then Terraform is invoked.
+This layer is where all user input is collected. [https://github.com/tmobile/jazz-installer/blob/master/installscripts/jazz-terraform-unix-noinstances/terraform.tfvars](installscripts/jazz-terraform-unix-noinstances/terraform.tfvars) is updated with the collected and computed inputs, and then Terraform is invoked.
 
 * The Python wizard should _always_ maintain support for non-interactive installs (e.g. no interactive-only prompts).
 * The Python wizard should _always_ maintain a clean internal separation between user input code and configuration update/prep tasks.
