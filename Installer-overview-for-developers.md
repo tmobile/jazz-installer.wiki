@@ -2,7 +2,7 @@ The installer currently supports 3 scenarios:
 
 * Scenario 1 - Existing Jenkins server and Bitbucket server (mostly used internally on our end, and the most complicated install scenario, with the largest set of installer inputs required)
 * Scenario 2 - Spins up and configures a Jenkins container, and uses an existing Bitbucket server, using info gathered by the wizard (also mostly used internally, next-most complex option, not sure we need this one honestly)
-* Scenario 3 - Spins up and configures a Jenkins and Bitbucket container (simplest, best option for testing, quick spin ups).
+* Scenario 3 - Spins up and configures a Jenkins and Gitlab container (simplest, best option for testing, quick spin ups).
 
 The installer is made up of 3 main layers, which are invoked in sequence:
 
@@ -16,8 +16,9 @@ This layer is where all user input is collected. [installscripts/jazz-terraform-
 * The Python wizard should *only ever* touch or update one thing: The `terraform.tfvars` file. That is its sole output. Terraform should then take that one file as input and handle the rest.
 
 ## Terraform
-Terraform stands up all AWS resources, and invokes all post-install scripts and provisioning steps.
-* Terraform scripts should be logically separated
+Terraform stands up all AWS resources, and invokes all post-install scripts and provisioning steps. Terraform also fetches the tmobile/jazz repo, pushes it to the configured SCM instance, bootstraps the core Jazz functions, and configures the Jenkins pipeline to deploy user functions to AWS.
+
+* Terraform scripts should be logically separated.
 * Everything to do with AWS should be handled with Terraform primitives, unless there is a very good reason not to.
 * If it is necessary to drop out of Terraform and run a script, that script should be in Python.
 
