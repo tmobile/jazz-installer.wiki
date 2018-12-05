@@ -16,7 +16,7 @@ This layer is where all user input is collected. [installscripts/jazz-terraform-
 * The Python wizard should *only ever* touch or update one thing: The `terraform.tfvars` file. That is its sole output. Terraform should then take that one file as input and handle the rest.
 
 ## Terraform
-Terraform stands up all AWS resources, and invokes all post-install scripts and provisioning steps. Terraform also fetches the tmobile/jazz repo, pushes it to the configured SCM instance, bootstraps the core Jazz functions, and configures the Jenkins pipeline to deploy user functions to AWS.
+Terraform stands up all AWS resources, and invokes all post-install scripts and provisioning steps. Terraform also fetches the [tmobile/jazz](tmobile/jazz) repo, pushes it to the configured SCM instance, bootstraps the core Jazz functions, and configures the Jenkins pipeline to deploy user functions to AWS.
 
 * Terraform scripts should be logically separated.
 * Everything to do with AWS should be handled with Terraform primitives, unless there is a very good reason not to.
