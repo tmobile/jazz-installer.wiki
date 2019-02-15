@@ -108,4 +108,4 @@ Follow the post-install steps covered [here](https://github.com/tmobile/jazz-ins
 
 # Limitations
 * Current version runs only on AWS Stack.
-* The Installer's docker containers has been ported into ECS Fargate (> v1.12) which has a disk space limit of 10GB and also the ECS Fargate is now intended for stateless services. So there will be issues with "No Disk space left". AWS is working on the features which will be released soon, https://github.com/aws/containers-roadmap/projects/1 . Once that feature is ready, installer will port those changes and fix those issues.
+* The installer's docker containers has been ported into ECS Fargate (> v1.12) which has a disk space limit of 10GB and also the ECS Fargate is now intended for stateless services. So there will be issues like "No disk space left". AWS is working on the features which will be released soon, https://github.com/aws/containers-roadmap/projects/1 . Once that feature is ready, installer will port those changes and fix those issues.
