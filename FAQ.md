@@ -16,6 +16,9 @@ For release v1.7 and higher you can benefit from automatic code quality and vuln
 
 2. Post-Install: To enable code quality post install, navigate to SLF/jazz-build-module and update the config file's values under the node $.CODE_QUALITY.   
 
+Note: As per the https://github.com/tmobile/jazz-installer/wiki#limitations , you have to disable the vulnerability scan
+from Jazz version > v1.12 since it has disk space limit of 10GB.
+
 ##### Q:  How can I invite users to register with my Jazz Instance?
 Share your Jazz home URL along with the registration code (default is Jazz)
 
