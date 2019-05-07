@@ -4,12 +4,22 @@ The installer currently supports 3 scenarios:
 * Scenario 2 - Spins up and configures a Jenkins container, and uses an existing Bitbucket server, using info gathered by the wizard (also mostly used internally, next-most complex option, not sure we need this one honestly)
 * Scenario 3 - Spins up and configures a Jenkins and Gitlab container (simplest, best option for testing, quick spin ups).
 
-The installer is made up of 3 main layers, which are invoked in sequence:
+Folder structure: 
+
+`installer` - `Installer.py` lives here.
+`installer/cli` - All the Python code/click modules that directly deal with collecting user input.
+`installer/helpers` - Shared helper routines.
+`installer/terraform` - Terraform scripts and all the resources they reference.
+`installer/configurators` - Python code that directly deals with configuring the various 3rd party components that Jazz relies on.
+
+
+
+The installer is made up of 2 main layers, which are invoked in sequence:
 
 ## Python wizard
-This is what is invoked by the user by running Installer.sh (old installer) and Installer.py (new installer). this should consist entirely of Python3 code and no shell scripts, but currently consists of a mixture of Python2 and shell scripts.
+This is what is invoked by the user by running Installer.py. This should consist entirely of Python3 code and no shell scripts.
 
-This layer is where all user input is collected. [installscripts/jazz-terraform-unix-noinstances/terraform.tfvars](https://github.com/tmobile/jazz-installer/blob/master/installscripts/jazz-terraform-unix-noinstances/terraform.tfvars) is updated with the collected and computed inputs, and then Terraform is invoked.
+This layer is where all user input is collected. We use the Click library for our CLI, so input can be passed in via CLI flags. If a CLI flag is not provided by the user in an interactive install, Click will prompt for the value. [installer/terraform/terraform.tfvars](https://github.com/tmobile/jazz-installer/blob/master/installer/terraform/terraform.tfvars) is updated with the collected and computed inputs, and then Terraform is invoked.
 
 * The Python wizard should _always_ maintain support for non-interactive installs (e.g. no interactive-only prompts).
 * The Python wizard should _always_ maintain a clean internal separation between user input code and configuration update/prep tasks.
