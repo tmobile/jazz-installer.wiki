@@ -52,19 +52,19 @@ Ensure that you have a standard install of Python 3.6 or greater, with `pip` and
 ```
 
 * Run the below commands to start the installation. This will set up a Python3 virtual env and install the required packages. 
-```
-git clone https://github.com/tmobile/jazz-installer.git
-cd jazz-installer
-python3 -m virtualenv env && source env/bin/activate
-pip install -r requirements.txt
-python Installer.py install --stackprefix myteststack --adminemail test@tst.com --region us-east-1 scenario3
-```
+    ```
+    git clone https://github.com/tmobile/jazz-installer.git
+    cd jazz-installer
+    python3 -m virtualenv env && source env/bin/activate
+    pip install -r requirements.txt
+    python Installer.py install --stackprefix myteststack --adminemail test@tst.com --region us-east-1 scenario3
+    ```
 
-**NOTE:** If you are looking to enable optional features like _code quality_, use the command listed [here](https://github.com/tmobile/jazz-installer/wiki/FAQ#q-how-do-i-enable-code-quality-and-vulnerability-scanning-in-jazz): 
+    * **NOTE:** If you are looking to enable optional features like _code quality_, use the command listed [here](https://github.com/tmobile/jazz-installer/wiki/FAQ#q-how-do-i-enable-code-quality-and-vulnerability-scanning-in-jazz): 
 
-**NOTE:** If you want to install a specific version of Jazz, or the latest `develop` version, simply: 
-    a. Clone the correct installer branch (e.g. for version 1.7): `git clone --branch 1.7 https://github.com/tmobile/jazz-installer.git`
-    b. Instruct the installer script to use the matching branch when installing the Jazz core: `python Installer.py install --branch 1.7 <other_args> scenario3`
+    * **NOTE:** If you want to install a specific version of Jazz, or the latest `develop` version, simply: 
+        a. Clone the correct installer branch (e.g. for version 1.7): `git clone --branch 1.7 https://github.com/tmobile/jazz-installer.git`
+        b. Instruct the installer script to use the matching branch when installing the Jazz core: `python Installer.py install --branch 1.7 <other_args> scenario3`
 
 3. Follow the installer wizard prompts:
    1. You will be asked to provide a prefix for your stack (**Please use only lowercase alphabets & numbers for tag name. Some of the artifacts are named using this information and AWS has restrictions on how we use this tag. DO NOT run the installer on top of an existing installation without first destroying the existing installation**).
