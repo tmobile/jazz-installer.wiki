@@ -9,7 +9,7 @@ This page describes the steps required for installing the [Jazz framework](https
 # Prerequisites
 * **Installer box**: Installer box that brings up the Jazz stack.
 
-   * You can use a CentOS (7.x) instance as your installer box. To create a new CentOS instance please refer [here](Jazz-Installer).
+   * You can use a CentOS (7.x) instance as your installer box. To create a new CentOS instance please refer [here](Installer-Box-Setup).
 
 * **AWS account**: Installation will deploy the platform components as well as create user services in AWS.
 
