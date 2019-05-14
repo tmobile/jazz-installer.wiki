@@ -51,7 +51,8 @@ Ensure that you have a standard install of Python 3.6 or greater, with `pip` and
     export AWS_SECRET_ACCESS_KEY=<YOUR_SECRET_KEY>
 ```
 
-* Run the below commands to start the installation. This will set up a Python3 virtual env and install the required packages. 
+
+    * Run the below commands to start the installation. This will set up a Python3 virtual env and install the required packages. 
     ```
     git clone https://github.com/tmobile/jazz-installer.git
     cd jazz-installer
@@ -66,12 +67,13 @@ Ensure that you have a standard install of Python 3.6 or greater, with `pip` and
         a. Clone the correct installer branch (e.g. for version 1.7): `git clone --branch 1.7 https://github.com/tmobile/jazz-installer.git`
         b. Instruct the installer script to use the matching branch when installing the Jazz core: `python Installer.py install --branch 1.7 <other_args> scenario3`
 
-3. Follow the installer wizard prompts:
-   1. You will be asked to provide a prefix for your stack (**Please use only lowercase alphabets & numbers for tag name. Some of the artifacts are named using this information and AWS has restrictions on how we use this tag. DO NOT run the installer on top of an existing installation without first destroying the existing installation**).
 
-   1. You will be asked to provide an admin email address that will be used to manage Jazz.
+    * You will then be prompted to input any required installer values. Note that all installer values can also be supplied as command line flags, to see the list of flags/options use the help flag for the option you need more information about, e.g. `python Installer.py install --help` or `python Installer.py install scenario3 --help`
+        * At a minimum, you will be asked to provide a prefix for your stack, as well as an admin email address that will be used to manage Jazz
+        * **DO NOT** run the installer on top of an existing installation without first destroying the existing installation (`python Installer.py uninstall`).
 
-4. Once the installation is complete, you should see a log similar to this:
+
+    * Once the installation is complete, you should see a log similar to this:
 ```
 Please use the following values for checking out Jazz
  ________________________________________________
@@ -86,7 +88,7 @@ Please use the following values for checking out Jazz
 }
 ```
 
-You can also run `tail -20 stack_creation.out` inside the `jazz-installer` directory to find the details to administer Jazz.
+You can also run `cat stack_details.json` inside the `jazz-installer` directory to see the above information for using your Jazz install at any time.
  
 Follow the post-install steps covered [here](https://github.com/tmobile/jazz-installer/wiki/Post-Install) before starting to use Jazz.
 
