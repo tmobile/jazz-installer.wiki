@@ -51,6 +51,7 @@ A list of the resources the Terraform installer will create [can be found here](
     export AWS_SECRET_ACCESS_KEY=<YOUR_SECRET_KEY>
     ```
 
+
 2. Run the below commands to start the installation. This will set up a Python3 virtual env and install the required packages. 
     ```
     git clone https://github.com/tmobile/jazz-installer.git
@@ -66,9 +67,12 @@ A list of the resources the Terraform installer will create [can be found here](
         a. Clone the correct installer branch (e.g. for version 1.7): `git clone --branch 1.7 https://github.com/tmobile/jazz-installer.git`
         b. Instruct the installer script to use the matching branch when installing the Jazz core: `python Installer.py install --branch 1.7 <other_args> scenario3`
 
+
 3. You will then be prompted to input any required installer values. Note that all installer values can also be supplied as command line flags, to see the list of flags/options use the help flag for the option you need more information about, e.g. `python Installer.py install --help` or `python Installer.py install scenario3 --help`
         * At a minimum, you will be asked to provide a prefix for your stack, as well as an admin email address that will be used to manage Jazz
         * **DO NOT** run the installer on top of an existing installation without first destroying the existing installation (`python Installer.py uninstall`).
+
+
 4. Once the installation is complete, you should see a log similar to this:
 ```
 Please use the following values for checking out Jazz
