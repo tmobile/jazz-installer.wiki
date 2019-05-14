@@ -25,6 +25,14 @@ This layer is where all user input is collected. We use the Click library for ou
 * The Python wizard should **_always_** maintain a clean internal separation between user input code and configuration update/prep tasks.
 * The Python wizard should **_only ever_** touch or update one thing: The `terraform.tfvars` file. That is its sole output. Terraform should then take that one file as input and handle the rest.
 
+### Adding new Python dependencies
+1. Make sure you're in the `jazz-installer` root folder and have a clean virtualenv (`rm -r $PWD/env`)
+2. Create a new virtualenv and install the existing deps cleanly: `python3 -m virtualenv env && source env/bin/activate
+pip install -r requirements.txt`
+3. Install your new package(s): `pip install my-funky-package`
+4. Update existing `requirements.txt`: `pip freeze > requirements.txt`
+5. Commit the updated `requirements.txt` file.
+
 ## Terraform
 Terraform stands up all AWS resources, and invokes all post-install scripts and provisioning steps. Terraform also fetches the [tmobile/jazz](https://github.com/tmobile/jazz) repo, pushes it to the configured SCM instance, bootstraps the [core](https://github.com/tmobile/jazz/tree/master/core) Jazz functions, and configures the Jenkins pipeline to deploy user functions to AWS.
 
