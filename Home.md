@@ -44,7 +44,7 @@ A list of the resources the Terraform installer will create [can be found here](
 
 **NOTE:** If you want to use the SCM(Gitlab) and CI system(Jenkins) instances the installer sets up for you, then no additional steps are required. If you wish to "bring your own" SCM and CI instances, please verify you have completed all the [Additional Prerequisites for Existing Instances](https://github.com/tmobile/jazz-installer/wiki/Additional-Prerequsites-For-Existing-Instances) steps _first_. 
 
-1. If have not already SSH'ed into to the installer box that you set up [here](https://github.com/tmobile/jazz-installer/wiki/Jazz-Installer), do so.
+1. If have not already SSH'ed into to the installer box that you set up [here](Installer-Box-Setup), do so.
     (a). (Optional) Export your AWSCLI credentials as environment variables if you have not already done so. If the credentials are not detected in the environment you will be asked for them later:
     ```
     export AWS_ACCESS_KEY_ID=<YOUR_ACCESS_KEY>
