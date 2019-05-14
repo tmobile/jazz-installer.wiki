@@ -31,7 +31,7 @@ Every explicit Python dependency should have an entry in `requirements.txt`. If 
 1. Make _**sure**_ you're in the `jazz-installer` root folder and have a clean virtualenv (`rm -r $PWD/env`), otherwise you will pollute `requirements.txt` with all the random junk you have installed on your box.
 2. Create a new virtualenv and install the existing deps cleanly: `python3 -m virtualenv env && source env/bin/activate
 pip install -r requirements.txt`
-3. Install your new package(s): `pip install my-funky-package`
+3. Now that you're inside the virtual env, install your new package(s): `pip install my-funky-package`
 4. Update existing `requirements.txt`: `pip freeze > requirements.txt`
 5. Commit the updated `requirements.txt` file.
 
