@@ -34,9 +34,9 @@ Note that not all AWS regions support all of these AWS resources yet, and if you
 A list of the resources the Terraform installer will create [can be found here](Resources), though running `terraform plan` will provide a more detailed and accurate listing.
 
 # Scenarios
-* Building stack in AWS using existing Jenkins and BitBucket instances. (Requires additional prep, see [Additional Prerequisites for Existing Instances](https://github.com/tmobile/jazz-installer/wiki/Additional-Prerequsites-For-Existing-Instances)) 
-* Building stack in AWS using an existing BitBucket instance and a Jenkins container. (Requires additional prep, see [Additional Prerequisites for Existing Instances](https://github.com/tmobile/jazz-installer/wiki/Additional-Prerequsites-For-Existing-Instances)) 
-* Building stack in AWS using a Gitlab and Jenkins container. (Recommended starting point)
+* **Scenario 1**: Building stack in AWS using existing Jenkins and BitBucket instances. (Requires additional prep, see [Additional Prerequisites for Existing Instances](https://github.com/tmobile/jazz-installer/wiki/Additional-Prerequsites-For-Existing-Instances)) 
+* **Scenario 2**: Building stack in AWS using an existing BitBucket instance and a Jenkins container. (Requires additional prep, see [Additional Prerequisites for Existing Instances](https://github.com/tmobile/jazz-installer/wiki/Additional-Prerequsites-For-Existing-Instances)) 
+* **Scenario 3**: Building stack in AWS using a Gitlab and Jenkins container. (Recommended starting point)
 
 # Install
 
