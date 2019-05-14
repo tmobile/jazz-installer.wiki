@@ -45,17 +45,13 @@ Ensure that you have a standard install of Python 3.6 or greater, with `pip` and
 **NOTE:** If you want to use the SCM(Gitlab) and CI system(Jenkins) instances the installer sets up for you, then no additional steps are required. If you wish to "bring your own" SCM and CI instances, please verify you have completed all the [Additional Prerequisites for Existing Instances](https://github.com/tmobile/jazz-installer/wiki/Additional-Prerequsites-For-Existing-Instances) steps _first_. 
 
 1. If have not already SSH'ed into to the installer box that you set up [here](https://github.com/tmobile/jazz-installer/wiki/Jazz-Installer), do so.
-
-1(a). (Optional) Export your AWSCLI credentials as environment variables if you have not already done so. If the credentials are not detected in the environment you will be asked for them later:
-
+    1(a). (Optional) Export your AWSCLI credentials as environment variables if you have not already done so. If the credentials are not detected in the environment you will be asked for them later:
 ```
     export AWS_ACCESS_KEY_ID=<YOUR_ACCESS_KEY>
     export AWS_SECRET_ACCESS_KEY=<YOUR_SECRET_KEY>
 ```
 
 2. Run the below commands to start the installation. This will set up a Python3 virtual env and install the required packages. 
-
-
 ```
 git clone https://github.com/tmobile/jazz-installer.git
 cd jazz-installer
@@ -63,9 +59,9 @@ python3 -m virtualenv env && source env/bin/activate
 pip install -r requirements.txt
 python Installer.py install --stackprefix myteststack --adminemail test@tst.com --region us-east-1 scenario3
 ```
-**NOTE:** If you are looking to enable optional features like _code quality_, use the command listed [here](https://github.com/tmobile/jazz-installer/wiki/FAQ#q-how-do-i-enable-code-quality-and-vulnerability-scanning-in-jazz): 
+    **NOTE:** If you are looking to enable optional features like _code quality_, use the command listed [here](https://github.com/tmobile/jazz-installer/wiki/FAQ#q-how-do-i-enable-code-quality-and-vulnerability-scanning-in-jazz): 
 
-**NOTE:** If you want to install a specific version of Jazz, or the latest `develop` version, simply: 
+    **NOTE:** If you want to install a specific version of Jazz, or the latest `develop` version, simply: 
     a. Clone the correct installer branch (e.g. for version 1.7): `git clone --branch 1.7 https://github.com/tmobile/jazz-installer.git`
     b. Instruct the installer script to use the matching branch when installing the Jazz core: `python Installer.py install --branch 1.7 <other_args> scenario3`
 
