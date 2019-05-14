@@ -57,7 +57,9 @@ A list of the resources the Terraform installer will create [can be found here](
 
 # Install
 
-Before proceeding with the installation, make sure [prerequisites](#prerequisites) are met. 
+Ensure that you have a standard install of Python 3.6 or greater, with `pip` and `setuptools`
+
+If you want to use the SCM(Gitlab) and CI system(Jenkins) instances the installer sets up for you, then no additional steps are required. If you wish to "bring your own" SCM and CI instances, please verify you have completed all the additional [environmental prerequisites](#prerequisites) for that _first_. 
 
 1. If have not already SSH'ed into to the installer box that you set up [here](https://github.com/tmobile/jazz-installer/wiki/Jazz-Installer), do so.
 
