@@ -40,17 +40,17 @@ A list of the resources the Terraform installer will create [can be found here](
 
 # Install
 
-Ensure that you have a standard install of Python 3.6 or greater, with `pip` and `setuptools`
+* Ensure that you have a standard install of Python 3.6 or greater, with `pip` and `setuptools`
 
 **NOTE:** If you want to use the SCM(Gitlab) and CI system(Jenkins) instances the installer sets up for you, then no additional steps are required. If you wish to "bring your own" SCM and CI instances, please verify you have completed all the [Additional Prerequisites for Existing Instances](https://github.com/tmobile/jazz-installer/wiki/Additional-Prerequsites-For-Existing-Instances) steps _first_. 
 
-* If have not already SSH'ed into to the installer box that you set up [here](https://github.com/tmobile/jazz-installer/wiki/Jazz-Installer), do so.
+1. If have not already SSH'ed into to the installer box that you set up [here](https://github.com/tmobile/jazz-installer/wiki/Jazz-Installer), do so.
     (a). (Optional) Export your AWSCLI credentials as environment variables if you have not already done so. If the credentials are not detected in the environment you will be asked for them later:
 ```
     export AWS_ACCESS_KEY_ID=<YOUR_ACCESS_KEY>
     export AWS_SECRET_ACCESS_KEY=<YOUR_SECRET_KEY>
 ```
-    * Run the below commands to start the installation. This will set up a Python3 virtual env and install the required packages. 
+2. Run the below commands to start the installation. This will set up a Python3 virtual env and install the required packages. 
     ```
     git clone https://github.com/tmobile/jazz-installer.git
     cd jazz-installer
@@ -65,7 +65,7 @@ Ensure that you have a standard install of Python 3.6 or greater, with `pip` and
     * You will then be prompted to input any required installer values. Note that all installer values can also be supplied as command line flags, to see the list of flags/options use the help flag for the option you need more information about, e.g. `python Installer.py install --help` or `python Installer.py install scenario3 --help`
         * At a minimum, you will be asked to provide a prefix for your stack, as well as an admin email address that will be used to manage Jazz
         * **DO NOT** run the installer on top of an existing installation without first destroying the existing installation (`python Installer.py uninstall`).
-    * Once the installation is complete, you should see a log similar to this:
+3. Once the installation is complete, you should see a log similar to this:
 ```
 Please use the following values for checking out Jazz
  ________________________________________________
