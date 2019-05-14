@@ -6,25 +6,16 @@ Please **DO NOT** destroy your Jazz installer instance (EC2) until you cleanup J
 
 ## Cleanup scripts
 
-If you haven't already, setup your AWS profile running the steps below:
-```
-aws configure
-aws configure set preview.cloudfront true
-```
-
 To tear down your _**entire**_ jazz install (including services created using Jazz), `cd` into the `jazz-installer` directory you ran the installer from and 
 run:
 ```
-destroy.sh all
+python3 Installer.py uninstall --mode=all
 ```
 
 If for some reason you wish to tear down all of Jazz's AWS resources _**but**_ want to leave services that were created using Jazz, instead run:
 ```
-destroy.sh frameworkonly
+python3 Installer.py uninstall --mode=frameworkonly
 ```
-
-Logs will be placed in `stack_deletion.out` in the same directory.
-
 
 ## Manual cleanup (for the services that you would have created)
 
