@@ -10,7 +10,7 @@ You can create:
 ##### Q: How do I enable _code quality_ and _vulnerability scanning_ in Jazz?
 For release v1.7 and higher you can benefit from automatic code quality and vulnerability scanning. You can enable this in multiple ways:
  
-1. Easiest is to enable this during install. Pass the `--sonarqube` flag. The updated `Installer.py` command would look like:  
+1. Easiest is to enable this during install. Pass the `--sonarqube` flag. The updated `Installer.py` command would look something like:  
 
 `python Installer.py install --stackprefix myteststack --adminemail test@tst.com --region us-east-1 --sonarqube scenario3`
 
