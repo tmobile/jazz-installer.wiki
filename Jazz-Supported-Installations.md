@@ -2,9 +2,9 @@
 
 Jazz can be installed through the following scenarios:
 
-1. Installation with existing Jenkins and Bitbucket services - Provisions Jazz stack and connects it with existing Jenkins and Bitbucket services.
-2. Installation with existing Bitbucket service and setting up new Jenkins service (as a container) - Uses existing Bitbucket service and spins up a Jenkins service as a container.
-3. Installation with provisioning new Gitlab and Jenkins services - Spins up Gitlab and Jenkins services as containers on your installer box.
+1. Scenario 1: Installation with existing Jenkins and Bitbucket services - Provisions Jazz stack and connects it with existing Jenkins and Bitbucket services.
+2. Scenario 2: Installation with existing Bitbucket service and setting up new Jenkins service (as a container) - Uses existing Bitbucket service and spins up a Jenkins service as a container in ECS.
+3. Scenario 3: Installation with provisioning new Gitlab and Jenkins services - Spins up Gitlab and Jenkins services as containers in ECS. (Recommended for trying out Jazz)
 
 ## AWS Resources 
 
