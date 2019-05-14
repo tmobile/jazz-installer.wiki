@@ -26,6 +26,8 @@ This layer is where all user input is collected. We use the Click library for ou
 * The Python wizard should **_only ever_** touch or update one thing: The `terraform.tfvars` file. That is its sole output. Terraform should then take that one file as input and handle the rest.
 
 ### Adding new Python dependencies
+Every explicit Python dependency should have an entry in `requirements.txt` If it does not, it will not be pulled in when the installer is run on other machines.
+
 1. Make sure you're in the `jazz-installer` root folder and have a clean virtualenv (`rm -r $PWD/env`)
 2. Create a new virtualenv and install the existing deps cleanly: `python3 -m virtualenv env && source env/bin/activate
 pip install -r requirements.txt`
