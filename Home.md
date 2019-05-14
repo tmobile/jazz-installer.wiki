@@ -63,9 +63,9 @@ A list of the resources the Terraform installer will create [can be found here](
 
     * **NOTE:** If you are looking to enable optional features like _code quality_, use the command listed [here](https://github.com/tmobile/jazz-installer/wiki/FAQ#q-how-do-i-enable-code-quality-and-vulnerability-scanning-in-jazz).
 
-    * **NOTE:** If you want to install a specific version of Jazz, or the latest `develop` version, simply: 
-        a. Clone the correct installer branch (e.g. for version 1.7): `git clone --branch 1.7 https://github.com/tmobile/jazz-installer.git`
-        b. Instruct the installer script to use the matching branch when installing the Jazz core: `python Installer.py install --branch 1.7 <other_args> scenario3`
+    * **NOTE:** If you want to install a specific version of Jazz, or the latest `develop` version, simply:
+        1. Clone the correct installer branch (e.g. for version 1.7): `git clone --branch 1.7 https://github.com/tmobile/jazz-installer.git`
+        2. Instruct the installer script to use the matching branch when installing the Jazz core: `python Installer.py install --branch 1.7 <other_args> scenario3`
 
 
 3. You will then be prompted to input any required installer values. Note that all installer values can also be supplied as command line flags, to see the list of flags/options use the help flag for the option you need more information about, e.g. `python Installer.py install --help` or `python Installer.py install scenario3 --help`
