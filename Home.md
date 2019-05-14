@@ -52,19 +52,22 @@ Ensure that you have a standard install of Python 3.6 or greater, with `pip` and
     export AWS_ACCESS_KEY_ID=<YOUR_ACCESS_KEY>
     export AWS_SECRET_ACCESS_KEY=<YOUR_SECRET_KEY>
 ```
-2. Run the below command to start the installation (if you are looking to enable optional features like _code quality_, use the command listed [here](https://github.com/tmobile/jazz-installer/wiki/FAQ#q-how-do-i-enable-code-quality-and-vulnerability-scanning-in-jazz): 
 
-a. Install **latest**: This can be unstable with pre-release bits in them:
+2. Run the below commands to start the installation. This will set up a Python3 virtual env and install the required packages. 
 
-`curl -L https://raw.githubusercontent.com/tmobile/jazz-installer/master/centos7-provision.sh | sh -s -- -ib master && cd jazz-installer && sh Installer.sh -b master`
 
-b. Install **specific** release: Choose a release tag from [here](https://github.com/tmobile/jazz-installer/releases) and replace the {relver} tag in the command below and run it:
+```
+git clone https://github.com/tmobile/jazz-installer.git
+cd jazz-installer
+python3 -m virtualenv env && source env/bin/activate
+pip install -r requirements.txt
+python Installer.py install --stackprefix myteststack --adminemail test@tst.com --region us-east-1 scenario3
+```
+**NOTE:** If you are looking to enable optional features like _code quality_, use the command listed [here](https://github.com/tmobile/jazz-installer/wiki/FAQ#q-how-do-i-enable-code-quality-and-vulnerability-scanning-in-jazz): 
 
-`(ver={relver}; curl -L https://raw.githubusercontent.com/tmobile/jazz-installer/$ver/centos7-provision.sh | sh -s -- -ib $ver && cd jazz-installer && sh Installer.sh -b $ver)`
-
-For example, to install **v1.6**, your command would be:
-
-`(ver=v1.6; curl -L https://raw.githubusercontent.com/tmobile/jazz-installer/$ver/centos7-provision.sh | sh -s -- -ib $ver && cd jazz-installer && sh Installer.sh -b $ver)`
+**NOTE:** If you want to install a specific version of Jazz, or the latest `develop` version, simply: 
+    a. Clone the correct installer branch (e.g. for version 1.7): `git clone --branch 1.7 https://github.com/tmobile/jazz-installer.git`
+    b. Instruct the installer script to use the matching branch when installing the Jazz core: `python Installer.py install --branch 1.7 <other_args> scenario3`
 
 3. Follow the installer wizard prompts:
 
