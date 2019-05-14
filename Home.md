@@ -50,8 +50,6 @@ Ensure that you have a standard install of Python 3.6 or greater, with `pip` and
     export AWS_ACCESS_KEY_ID=<YOUR_ACCESS_KEY>
     export AWS_SECRET_ACCESS_KEY=<YOUR_SECRET_KEY>
 ```
-
-
     * Run the below commands to start the installation. This will set up a Python3 virtual env and install the required packages. 
     ```
     git clone https://github.com/tmobile/jazz-installer.git
@@ -60,19 +58,13 @@ Ensure that you have a standard install of Python 3.6 or greater, with `pip` and
     pip install -r requirements.txt
     python Installer.py install --stackprefix myteststack --adminemail test@tst.com --region us-east-1 scenario3
     ```
-
     * **NOTE:** If you are looking to enable optional features like _code quality_, use the command listed [here](https://github.com/tmobile/jazz-installer/wiki/FAQ#q-how-do-i-enable-code-quality-and-vulnerability-scanning-in-jazz): 
-
     * **NOTE:** If you want to install a specific version of Jazz, or the latest `develop` version, simply: 
         a. Clone the correct installer branch (e.g. for version 1.7): `git clone --branch 1.7 https://github.com/tmobile/jazz-installer.git`
         b. Instruct the installer script to use the matching branch when installing the Jazz core: `python Installer.py install --branch 1.7 <other_args> scenario3`
-
-
     * You will then be prompted to input any required installer values. Note that all installer values can also be supplied as command line flags, to see the list of flags/options use the help flag for the option you need more information about, e.g. `python Installer.py install --help` or `python Installer.py install scenario3 --help`
         * At a minimum, you will be asked to provide a prefix for your stack, as well as an admin email address that will be used to manage Jazz
         * **DO NOT** run the installer on top of an existing installation without first destroying the existing installation (`python Installer.py uninstall`).
-
-
     * Once the installation is complete, you should see a log similar to this:
 ```
 Please use the following values for checking out Jazz
