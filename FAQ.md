@@ -3,9 +3,11 @@ We test with and recommend an `t2.small` CentOS7 AMI. We are working on supporti
 
 ##### Q:  What types of services can I create using Jazz?
 You can create:
-1. RESTful API's
-2. AWS Lambda functions (schedule based too!)
-3. Web applications 
+
+1. RESTful APIs
+2. Functions with triggers (schedule based too!)
+3. Static Websites
+4. Services leveraging Serverless Framework
 
 ##### Q: How do I enable _code quality_ and _vulnerability scanning_ in Jazz?
 For release v1.7 and higher you can benefit from automatic code quality and vulnerability scanning. You can enable this in multiple ways:
