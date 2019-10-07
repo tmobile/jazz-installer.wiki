@@ -95,21 +95,4 @@ A list of the resources the Terraform installer will create [can be found here](
 
 # Limitations
 * Current version runs only on AWS Stack.
-* From Jazz version > [**v1.12**](https://github.com/tmobile/jazz-installer/releases/tag/v1.12), installer deploys docker containers (related to internal Jazz components) to ECS Fargate service. Currently, you may run into disk space errors because of underlying issue with ECS Fargate (Has a disk space limit of 10GB as described [here](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/fargate-task-storage.html). AWS is working on related features according to their [roadmap](https://github.com/aws/containers-roadmap/projects/1). We'll implement changes that can potentially resolve these issues as soon as related features are available in AWS Fargate.
-
-* Note: To resolve disk space issue in Jenkins, Go to Jenkins script console (JenkinsURL/script) and run the below code snippet
-  ```
-  def sout = new StringBuilder(), serr = new StringBuilder()
-  def proc = 'rm -rf /var/jenkins_home/workspace/jazz_ui/jazz_ui '.execute()
-  def list = ["build_modules","jazz_admin","jazz_assets","jazz_codeq","jazz_create-serverless-service","jazz_delete- serverless-service","jazz_deployments","jazz_email","jazz_environments","jazz_events","jazz_is-service-available","jazz_is-slack-channel-available","jazz_login","jazz_logout","jazz_logs","jazz_metrics","jazz_scm-webhook","jazz_services","jazz_slack-channel","jazz_test-lambda","jazz_usermanagement"]
-  for (item in list) {
-     proc = "rm -rf /var/jenkins_home/workspace/build-pack-api/$item".execute()
-  }
-  proc.consumeProcessOutput(sout, serr)
-  proc.waitForOrKill(1000)
-  if (serr) {
-	println "error > $serr"
-  } else {
-    println "done > $sout"
-  }
-  ```
+* From Jazz version > [**v1.12**](https://github.com/tmobile/jazz-installer/releases/tag/v1.12), installer deploys docker containers (related to internal Jazz components) to ECS Fargate service. Currently, Fargate tasks only support nonpersistent storage volumes as described [here](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/fargate-task-storage.html). AWS is working on related features according to their [roadmap](https://github.com/aws/containers-roadmap/projects/1). We'll implement changes that can potentially resolve these limitations as soon as related features are available in AWS Fargate.
