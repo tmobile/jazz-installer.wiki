@@ -5,13 +5,9 @@
 
 3. Select a CentOS (7.x+) AMI (We recommend `chef-highperf-centos7-201711290007 (ami-0036ab7a)`)
 
-4. Select a "t2.micro" instance type (If you are targeting [Scenario 2 or 3](https://github.com/tmobile/jazz-installer/wiki#scenarios), we recommend a `t2.large` instance, as Jenkins and Gitlab containers will require that. Also choose 20+GB of hard disk space for your git repos as well as Jenkins jobs.)
+4. Select a "t2.micro" instance type
 
 5. Click on the "Review and Launch" button
-* If you are targeting [Scenario 3](https://github.com/tmobile/jazz-installer/wiki#scenarios) make sure you open the following ports for the installer to work: 22, 80, 443, 2200, 2201, 8080, 8081. 
-
- [[https://github.com/tmobile/jazz/blob/master/misc/wiki/images/security%20group%20for%20scenario%203.png|Scenario 3 Ports]]
-* If you are targeting [Scenario 2 or 3](https://github.com/tmobile/jazz-installer/wiki#scenarios) and plan to start/stop instance, assign an Elastic IP so that the stack continues to function when you stop and restart your instance.
 
 6. Click on the "Launch" button
 
@@ -22,3 +18,20 @@
 Once the instance is up and running, provide a name to the Instance.
 
 Now you can login into the installer box `(ssh -i {your pem key} centos@{Installer IP Address})` and [continue with the installation](https://github.com/tmobile/jazz-installer/wiki/#install).
+
+## Launch Ubuntu EC2 Instance - Only for [Scenario 2 or 3](https://github.com/tmobile/jazz-installer/wiki#scenarios)
+1. Open the [EC2 console](https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Instances:sort=instanceState) in your browser.
+
+2. Click on the Launch Instance button
+
+3. Select Ubuntu 18 AMI (We recommend `Ubuntu 18.04 LTS`)
+
+4. Select a "t2.micro" instance type
+
+5. Click on the "Review and Launch" button
+
+6. Click on the "Launch" button
+
+Once the instance is up and running, provide a name to the Instance.
+
+Now you can login into the installer box `(ssh -i {your pem key} ubuntu@{Installer IP Address})` and [continue with the installation](https://github.com/tmobile/jazz-installer/wiki/#install).
