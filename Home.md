@@ -21,12 +21,15 @@ Ensure you have the IAM keys with sufficient permissions to create the following
     AWS::CloudFront
     AWS::Cognito
     AWS::DynamoDB    
-    AWS::ECR
+    AWS::ECS
     AWS::Elasticsearch
     AWS::IAM::Policy
     AWS::Kinesis
     AWS::Lambda
     AWS::S3::Bucket
+    AWS::Cloudwatch
+    AWS::RDS
+    AWS::ELB
 
 Note that not all AWS regions support all of these AWS resources yet, and if you pick a region that lacks support for one or more of these resource types, the installer will fail. Refer to [the AWS offical region table](https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/) for an up-to-date listing. The installer has been tested in the following regions:
 * us-east-1
