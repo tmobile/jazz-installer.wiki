@@ -1,5 +1,5 @@
-##### Q: What configuration is recommended for Scenario 3?
-We test with and recommend an `t2.small` CentOS7 AMI. We are working on supporting other AMI types and smaller instances.
+##### Q: What configuration is recommended for Scenario 3? 
+We test with and recommend an `t2.micro` CentOS7 AMI or Ubuntu18. Also We support CentoOS7 or Ubuntu18 local machines as well.
 
 ##### Q:  What types of services can I create using Jazz?
 You can create:
