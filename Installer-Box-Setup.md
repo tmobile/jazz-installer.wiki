@@ -19,6 +19,8 @@ Once the instance is up and running, provide a name to the Instance.
 
 Now you can login into the installer box `(ssh -i {your pem key} centos@{Installer IP Address})` and [continue with the installation](https://github.com/tmobile/jazz-installer/wiki/#install).
 
+Note: Run centos7-provision.sh script to install the prerequisite
+
 ## Launch Ubuntu EC2 Instance - Only for [Scenario 2 or 3](https://github.com/tmobile/jazz-installer/wiki#scenarios)
 1. Open the [EC2 console](https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Instances:sort=instanceState) in your browser.
 
@@ -38,3 +40,5 @@ Now you can login into the installer box `(ssh -i {your pem key} centos@{Install
 Once the instance is up and running, provide a name to the Instance.
 
 Now you can login into the installer box `(ssh -i {your pem key} ubuntu@{Installer IP Address})` and [continue with the installation](https://github.com/tmobile/jazz-installer/wiki/#install).
+
+Note: Run ubuntu-provision.sh script to install the prerequisite
