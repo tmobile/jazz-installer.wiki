@@ -32,6 +32,9 @@ Now you can login into the installer box `(ssh -i {your pem key} centos@{Install
 
 6. Click on the "Launch" button
 
+7. Select the appropriate “Existing RSA Key" so that you can later connect via SSH. **IF YOU DO NOT DO THIS YOU CANNOT CONNECT TO THE MACHINE**
+
+8. Click on “Launch Instances”. It will take some time to launch the instance.
 Once the instance is up and running, provide a name to the Instance.
 
 Now you can login into the installer box `(ssh -i {your pem key} ubuntu@{Installer IP Address})` and [continue with the installation](https://github.com/tmobile/jazz-installer/wiki/#install).
